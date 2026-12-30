@@ -443,9 +443,33 @@
     "source": "hackernews",
     "lane": "role",
     "group": "founder",
-    "title": "The recovery of the Morris Worm's original source code, after 38 years",
-    "url": "https://news.ycombinator.com/item?id=51098118",
-    "text": "Robert T. Morris (whom the Morris worm is named after) was a cofounder of ViaWeb and Y Combinator with Paul Graham in case anyone did not know."
+    "title": "Anthropic refused $100k refund to AI researcher",
+    "url": "https://news.ycombinator.com/item?id=51115347",
+    "text": "When companies go bankrupt, they typically have taken your money for a product and then don&#x27;t deliver said product. You&#x27;re just out of luck. A court can deliver a judgement, but that money is gone. But hey, sounds like he a baller with one of those titanium black credit cards and he can just chargeback. You know, co-founder with 100M valuation. I can&#x27;t feel terribly sorry for either side."
+  },
+  {
+    "source": "hackernews",
+    "lane": "role",
+    "group": "founder",
+    "title": "The great de-skilling of tech workers",
+    "url": "https://news.ycombinator.com/item?id=51109752",
+    "text": "If it doesn&#x27;t need your input, then that&#x27;s a signal that the thing you&#x27;re having it produce isn&#x27;t very interesting or original. If you&#x27;re a founder or entrpreneur, that should be a big red flag that your idea isn&#x27;t some genius technical marvel and that the opportunity behind your business need specifically be on the business&#x2F;sales side. If you&#x27;re an IC and all your tasks look like this, it&#x27;s a big red flag that you should be looking for a new job or new career because your time is almost up."
+  },
+  {
+    "source": "hackernews",
+    "lane": "role",
+    "group": "founder",
+    "title": "Why Anthropic is a bad company",
+    "url": "https://news.ycombinator.com/item?id=51109330",
+    "text": "&gt; When Anthropic announced the trust in 2023, one of its five founding trustees was Zach Robinson, then interim CEO of Effective Ventures US, formerly the Centre for Effective Altruism. Another was Paul Christiano, founder of the Alignment Research Center. The evaluation group at Christiano&#x27;s organization spun out and became METR, the folks who reported the missing training examples at Anthropic. METR says it hasn&#x27;t accepted funding from AI companies. Ah yes, so much for the &quot;independent external evaluators&quot;..."
+  },
+  {
+    "source": "hackernews",
+    "lane": "role",
+    "group": "founder",
+    "title": "The great de-skilling of tech workers",
+    "url": "https://news.ycombinator.com/item?id=51109752",
+    "text": "If it doesn&#x27;t need your input, then that&#x27;s a signal that the thing you&#x27;re having it produce isn&#x27;t very interesting or original. If you&#x27;re a founder or entrpreneur, that should be a big red flag that your idea isn&#x27;t some genius technical marvel and that the opportunity behind your business need specifically be on the business&#x2F;sales side. If you&#x27;re an IC and all your tasks look like this, it&#x27;s a big red flag that you should be looking for a new job or new career because your time is almost up."
   },
   {
     "source": "hackernews",
@@ -536,12 +560,100 @@
     "text": "Location: Berlin, Germany Remote: Yes, also open to Berlin-based roles Willing to relocate: No, open to travel LinkedIn: https:&#x2F;&#x2F;www.linkedin.com&#x2F;in&#x2F;brendanmulholland1&#x2F; Email: hire@bmulholland.ca I’m looking for a founding engineer role where I can help shape what the company builds and how it builds it. I spent six years as technical co-founder of Recital ( https:&#x2F;&#x2F;recitalapp.com&#x2F; ), taking the product from the first build through enterprise deployments and hiring and leading the engineering team. I work from both ends. Top-down, I look at what customers need and what the business has to prove. Bottom-up, I look at what the technology makes possible, including opportunities the company might not have considered yet. I bring those together to decide what’s worth building and where to invest. I want to set up engineering so coding agents can handle "
   },
   {
-    "source": "hackernews",
+    "source": "remoteok",
     "lane": "role",
-    "group": "founder",
-    "title": "Post-quantum encryption adoption",
-    "url": "https://news.ycombinator.com/item?id=50718751",
-    "text": "&gt; I don&#x27;t see any global psychosis. Who says the end is near? Have many outside of IT and security noticed at all? This particular story about AI potentially breaking all encryption was first page of NY Post, front page on Euronews, front page on Al Jazeera, front page on Reuters. It doesn&#x27;t get more mainstream than that. I don&#x27;t get why you jump to tell me I&#x27;m wrong without checking the facts. &gt; one could indeed think her relationship to this organization lasted until mid-August As you said before, &quot;This is your belief, nothing more.&quot; &gt; I haven&#x27;t found any reason to believe she was still paid by Tarbell when the article was written. You also haven&#x27;t found any reason to believe she&#x27;s not still paid by Tarbell. Previously you believed their relationship ended in May, there&#x27;s no reason to move the goalpost now. Let&#x27;s just admi"
+    "group": "ai_ml",
+    "title": "Marketing Analytics Manager — Keeper Security",
+    "url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
+    "text": "marketing. Keeper Security is hiring a driven Marketing Analytics Manager who is passionate about data, insights and performance measurement to drive pipeline and revenue growth. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates who live near our global headquarters in Chicago, Illinois.Â Keeperâs cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and play a critical role in shaping how marketing performance is measured, optimized and aligned to revenue ou"
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Analyst Relations Manager — Rubrik Job Board",
+    "url": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+    "text": "marketing. Analyst Relations Manager, Identity &amp; Agentic Our focus is on people who produce extraordinary results. We need individuals who are comfortable in ambiguity and energized by a challenge. If you have limitless drive and like to win, we want to talk to you. We're looking for an Analyst Relations Manager to lead industry analyst engagement for our Identity security portfolio. You'll build and deepen relationships with the analysts at firms like Gartner, Forrester and IDC who cover identity and access management, identity threat detection and response, and cyber resilience, and with the internal teams and executives who engage them. Reporting to the Director of Analyst Relations, "
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Product Manager - AI Inference & Model Serving — Mirantis",
+    "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+    "text": "product. Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open source innovation with deep expertise in Kubernetes orchestration, Mirantis empowers platform engineering teams to deliver composable, production-ready developer platforms across any environmentâon-premises, in the cloud, at the edge, or in sovereign data centers. As enterprises navigate the growing complexity of AI-driven workloads, Mirantis delivers the automation, GPU orchestration, and policy-driven control needed to manage i"
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Product Manager, AI Inference Infrastructure — Mirantis",
+    "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+    "text": "product. Company Description About Mirantis &amp; the Role Mirantis builds k0rdent AI , a Kubernetes-native control plane for operating GPU infrastructure and distributed AI workloads across on-premises, cloud, edge, and sovereign data centers. Weâre hiring a Product Manager to own AI inference and model serving on k0rdent AI âspanning both product technology and go-to-market. You will define how neoclouds, sovereign clouds, and enterprises deploy, scale, and operate production inference, balancing latency, throughput, reliability, and cost across the full stack while driving how we price, position, and win in the market. Job Description What Youâll Do: Own the roadmap: Define product "
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Specialist Adoption Architect — Red Hat",
+    "url": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+    "text": "devops. The Specialist Adoption Architect works independently to resolve complex adoption challenges through creative solutioning, ensuring successful product deployment and consumption growth. This role assesses technical and organizational barriers, designs tailored enablement strategies, and collaborates with Account Solution Architects (ASAs) and Customer Success Executives (CSEs) to define success plans. The Specialist Adoption Architect may coordinate activities of other team members (team lead), mentor junior staff, and influence adoption best practices across the organization. Key stakeholders include account teams, product leaders, and customers. What you will do: Provide adoption e"
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Cloud Services Software Engineer — NVIDIA",
+    "url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+    "text": "devops. Joining NVIDIA's DGX Cloud Team means contributing to the infrastructure that powers our innovative AI research. This team focuses on optimizing efficiency and resiliency of ML workloads, as well as developing scalable AI infrastructure tools and services. Our objective is to deliver a stable, scalable environment for AI researchers, providing them with the vital resources and scale to champion innovation. We are seeking a distributed software engineer to join our team! As a Senior engineer, you'll be instrumental in developing and optimizing AI infrastructure services to bring peak AI performance and high resiliency for DGX Cloud. Your expertise in cloud services software architectu"
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Senior HPC Networking Engineer — Mirantis",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
+    "text": "customer support. Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open source innovation with deep expertise in Kubernetes orchestration, Mirantis empowers platform engineering teams to deliver composable, production-ready developer platforms across any environmentâon-premises, in the cloud, at the edge, or in sovereign data centers. As enterprises navigate the growing complexity of AI-driven workloads, Mirantis delivers the automation, GPU orchestration, and policy-driven control needed to"
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors — Zscaler",
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
+    "text": "customer support. Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the worldâs largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the worldâs hardest security challeng"
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Customer Experience Manager — Protective Life",
+    "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
+    "text": "exec. The work we do has an impact on millions of lives, and you can be a part of it. WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and peace of mind when our customers need it most. The Customer Experience Manager leads a team of Customer Experience Advocates responsible for delivering accurate, responsive, and high-quality service to Protective Life customers. This role oversees team performance, employee development, and operational efficiency while driving continuous improvement across people, processes, and technology. The manager uses performance data, customer insights, and ope"
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Senior Manager of Public Sector, Professional Services — GitLab",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-public-sector-professional-services-gitlab-1139545",
+    "text": "customer support. GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, a"
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Senior Director of Engineering, Security Solutions (AI-First) — PDI Technologies",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+    "text": "programming. At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency. By âConnecting Convenienceâ across the globe, we empower businesses to increase productivity, make more informed decisions, and engage faster with customers through loyalty programs, shopper insights, and unmatched real-time market intelligence via mobile applications, such as GasBuddy.Â Weâre a global team committed to excellence, collaboration, and driving real impact. Explore our opportunities and become part of a company that values diversity, integrity, and growth. We are looking for an"
+  },
+  {
+    "source": "remoteok",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Senior Technical Support Representative — Entrata",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-representative-entrata-1139540",
+    "text": "customer support. Since 2003, Entrata has evolved from a visionary, student-led startup into a global leader in AI-driven property management technology. Today, we power the industry's most essential operating system, serving owners and residents worldwide through a comprehensive suite of intelligent leasing, payment, and communication tools powered by cutting-edge AI. With a proven track record of sustained growth and a global team of more than 2,200 employees, we offer the rare combination of established stability and high-velocity innovation. Recognized by the Silicon Slopes Hall of Fame and the Utah Business Fast 50, Entrata fosters a culture of radical transparency and entrepreneurial e"
   },
   {
     "source": "remoteok",
@@ -768,102 +880,6 @@
     "text": "devops. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their"
   },
   {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Order Operations Analyst — Juniper Square",
-    "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
-    "text": "other. About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâre the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, weâve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, weâre reimagining how private markets operate, embedding intelligence across every workflow. Founder-led since 2014, backed by $35"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Customer Reliability Engineer — Vultr",
-    "url": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
-    "text": "programming. Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company. Vultr Cares 100% company-paid insurance pr"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Outdoor Data Operations Contractor — AllTrails",
-    "url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
-    "text": "other. About AllTrailsÂ AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the worldâs largest outdoor community, with members and trails around the globe, and supports inclusive access to nature. Every day, we solve incredibly hard problems to get more people outside, for their wellbeing and the collective care of the natural world. Join us! Â Â About the role AllTrails is looking for a U.S.-based Outdoor Data Operations Contractor to help build the nextÂ generation of high-value outdoor data. This role is focused less on routine trail maintenance and more on creating new, bespoke,Â hard-"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Senior Customer Reliability Engineer — Vultr",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498",
-    "text": "programming. Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company. Vultr Cares 100% company-paid insurance pr"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Resident Network Engineer — Vultr",
-    "url": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
-    "text": "programming. Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest privately-held cloud infrastructure company. Vultr Cares 100% company-paid insurance pr"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Senior Account Executive — Mixpanel",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-mixpanel-1139495",
-    "text": "sales. About Mixpanel Mixpanel gives product teams verified evidence on what customers do, why, and what to do next. Teams at more than 29,000 companies use it to decide what to build, ship big bets as experiments and measure whether a release was worth it, all from one set of numbers every team can check. Learn more at mixpanel.com . About the Sales Team The Sales team brings Mixpanel to companies that arenât customers yet. We open new relationships, run the deals, and win the customers that grow Mixpanel across North America. We work side by side with Sales Engineering, Marketing, and our Customer teams, and we share what we learn so everyone sells better. About the Role Weâre hiring a"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Account Executive — Mixpanel",
-    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-mixpanel-1139494",
-    "text": "sales. About Mixpanel Mixpanel gives product teams verified evidence on what customers do, why, and what to do next. Teams at more than 29,000 companies use it to decide what to build, ship big bets as experiments and measure whether a release was worth it, all from one set of numbers every team can check. Learn more at mixpanel.com . About the Sales Team The Sales team brings Mixpanel to companies that arenât customers yet. We open new relationships, run the deals, and win the customers that grow Mixpanel across North America. We work side by side with Sales Engineering, Marketing, and our Customer teams, and we share what we learn so everyone sells better. About the Role Weâre hiring a"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Head of Product Marketing — Lattice",
-    "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
-    "text": "marketing. This is Marketing at Lattice We're looking for a Head of Product Marketing to accelerate Lattice's upmarket growth and establish Pace, our new AI-native business performance platform. You're an exceptional storyteller, commercially minded strategist, and hands-on leader with experience across enterprise and product-led growth motions. You'll lead and develop our product marketing team, reporting to the Chief Marketing &amp; Strategy Officer. What You Will Do Positioning and storytelling: Own positioning, messaging, and competitive differentiation across Lattice and Pace. Turn complex capabilities into compelling narratives that resonate with end users, buyers, and executives. Ente"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Creative Director — Lattice",
-    "url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
-    "text": "marketing. This is Marketing at Lattice We're looking for a Creative Director to shape Lattice's creative vision and expression as we redefine business performance for a world of people and AI. You'll bring our strategy to life through distinctive brand identities, compelling storytelling, and exceptional creative experiences. You're equal parts creative visionary, storyteller, and hands-on builder, with a strong point of view and the ability to turn ambitious ideas into impactful work. Reporting to the Chief Marketing &amp; Strategy Officer, you'll lead a lean creative team and reimagine how a modern creative function operates in an AI-native world. What You Will Do Own the creative vision:"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Senior Security Engineer — Think Ahead",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
-    "text": "devops. AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to speak up, make change, and drive the culture at AHEAD.Â Â We are an equal opportunity employer,Â andÂ do not discriminateÂ based onÂ an individual's race, national origin, color, gender, gender identity, gender expression, sexual orientation, religion, age, disability, maritalÂ status,Â or a"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Solution Architect - US — Stardog",
-    "url": "https://remoteOK.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
-    "text": "customer support. Stardog, the leading Enterprise Knowledge Graph platform, turns data into knowledge to power more effective digital transformations. Industry leaders including Bosch, NASA, and Raytheon use Stardog to create a flexible data layer that can support countless applications. One ofÂ Fast Company 's prestigious Most Innovative Companies , Stardog is a fast-growing venture-backed company with a globally distributed team. We are looking for an experienced, customer-facing Solution Architect to join our growing team. In this role, you will be responsible for delivering technology solutions that align with business goals and technical requirements. You will work closely with stakehol"
-  },
-  {
-    "source": "remoteok",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Order Management Specialist — CDW",
-    "url": "https://remoteOK.com/remote-jobs/remote-order-management-specialist-cdw-1139487",
-    "text": "other. The Oder Management Specialist utilizes experience, applied to knowledge of standard practices and procedures, to balance a range of operational and vendor obligations that support and complement cloud subscription sales to business, government, education and healthcare clients. The individual in this role maintains a high level of accuracy, uses existing procedures to solve problems and collaborates with team members to foster an environment of continuous improvement of team and self. What youâll do Partners and collaborates with CDW Sales and/or other departments to ensure operational areas meet or exceed clientâs transactional specifications and timeline requirements Oversees a"
-  },
-  {
     "source": "remotive",
     "lane": "role",
     "group": "ai_ml",
@@ -1267,161 +1283,313 @@
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Principal Leader, EVA Health Economics (Remote - US or Canada) — Cytel",
-    "url": "https://himalayas.app/companies/cytel/jobs/principal-leader-eva-health-economics-remote-us-or-canada?utm_source=api",
-    "text": "Health-Economics-Manager, Market-Access-Specialist, HEOR-Specialist, Pricing-Analyst, Reimbursement-Specialist. Provide technical health economics expertise at affiliate level by identifying solutions and defining projects to inform and optimize pricing, reimbursement and market access; act as Senior Technical Lead for assigned health economics and other projects; mentor junior health economists; contribute to the further development of health economics solutions, client service and commercial success. Originally posted on Himalayas "
+    "title": "Principal Software Engineer — Tango",
+    "url": "https://himalayas.app/companies/tangoanalytics/jobs/principal-software-engineer?utm_source=api",
+    "text": "Principal-Software-Engineer, Software-Engineer, Software-Architect, Principal-Engineer, Cloud-Architect. Let’s Tango ! Where Innovation Meets Impact. At Tango Analytics, we’re all about helping businesses make smarter decisions through powerful technology, insightful data, and a whole lot of collaboration. Whether you're a creative thinker, a strategic planner, a tech wizard, or a customer champion, there's a place for you on our team. We believe work should be meaningful and fun — so if you're ready to make a difference while enjoying the journey, come join us and let's Tango ! We are looking for a Principal Software Engineer to join our dynamic and growing Engineering team. Key Responsibil"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior DevOps Engineer — Smile Train",
-    "url": "https://himalayas.app/companies/smile-train/jobs/senior-devops-engineer?utm_source=api",
-    "text": "DevOps-Engineer, Site-Reliability-Engineer, Cloud-Infrastructure-Engineer, Platform-Engineer. About Smile Train Smile Train is the world’s leading cleft-focused organization. Our vision is a world where everyone has access to safe, high-quality comprehensive cleft care and can live a full and healthy life. We train and support doctors and other medical professionals to provide our patients with free, life-changing, comprehensive cleft treatment. This sustainable model has allowed us to support more than 2 million cleft surgeries in 95+ countries since our founding in 1999, and we’re still just getting started. We are truly changing the world one smile at a time! Make a Difference! Smile Trai"
+    "title": "B2B Sales & Neukundengewinnung (Teilzeit, m/w/d) — Appetizer Labs",
+    "url": "https://himalayas.app/companies/appetizer-labs/jobs/b2b-sales-neukundengewinnung-teilzeit-m-w-d?utm_source=api",
+    "text": "Sales-Development-Representative, B2B-Sales-Representative, Telesales-Representative, Lead-Generation-Specialist, Business-Development-Representative. Was dich bei Appetizer Labs erwartet Du hast Bock auf echten B2B-Vertrieb am Telefon? Du lässt dich weder vom Vorzimmer noch von „Schicken Sie mal eine Mail“ abwimmeln und willst, dass sich deine Leistung direkt auf dem Konto zeigt? Bei Appetizer Labs bauen wir individuelle Automatisierungs- und KI-Systeme für inhabergeführte mittelständische B2B-Betriebe in Deutschland. Wir sorgen dafür, dass Teams wieder Luft für ihr Kerngeschäft haben und DSGVO-konforme KI im Alltag nutzen. Dafür suchen wir dich in Teilzeit (15 bis 20 Stunden pro Woche) für"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Strategy Manager, Life Sciences R&D — Accenture",
-    "url": "https://himalayas.app/companies/accenture/jobs/strategy-manager-life-sciences-r-d?utm_source=api",
-    "text": "Strategy-Manager, Consulting-Manager, R&D-Strategy-Manager, Life-Sciences-Consultant, Engagement-Manager. About the role: We are seeking a Manager or to play a critical role within our growing R&amp;D strategy team to focus on R&amp;D reinvention across the value chain: helping clients move beyond incremental improvement to AI-enabled transformation of how they discover, develop, and deliver medicines. This high-impact role sits at the intersection of biopharma R&amp;D, digital innovation, and enterprise transformation — advising R&amp;D leaders at the world's leading pharmaceutical and biotech companies. You will own end-to-end strategy workstreams and engagements, engage with clients acros"
+    "title": "DevSecOps Pleno — MadeinWeb",
+    "url": "https://himalayas.app/companies/madeinweb/jobs/devsecops-pleno?utm_source=api",
+    "text": "DevSecOps-Engineer, DevSecOps-Specialist, Cloud-Security-Engineer, Security-Operations-Engineer, Site-Reliability-Engineer. 📍DEVSECOPS PLENO Estamos buscando duas pessoas DevSecOps Plenas para atuar alocadas em um grande cliente, na área de Infraestrutura e Segurança, apoiando a redução contínua de riscos em nuvem, Kubernetes, pipelines e servidores. Você atuará próximo de Infraestrutura, DevOps, Desenvolvimento e Segurança da Informação, com foco em gestão de vulnerabilidades, correções, automação, evidências e conformidade. ➡ PRINCIPAIS ATIVIDADES: Operar a gestão de vulnerabilidades com Tenable ou ferramenta semelhante, incluindo triagem, priorização, prazos e evidências. Corrigir achado"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior Project Analyst - Project Execution - Contract — Transocean",
-    "url": "https://himalayas.app/companies/transocean-com/jobs/senior-project-analyst-project-execution-contract?utm_source=api",
-    "text": "Project-Accountant, Project-Analyst, Project-Accounting-Manager, Project-Controls-Analyst, Cost-Control-Analyst. Finance Group Transocean is focused on being the employer of choice for the drilling industry. We are challenging ourselves every day to push the performance of the company through technological advances and passion for our work. Job Summary Provide the administration support of a project in regard to accounting, cost control, cost tracking, project team administration, project filing, document and communication, immigration, visas, taxes, local compliance etc., control in accordance with Company corporate standards and procedure. Job Description Key Roles &amp; Responsibilities A"
+    "title": "Territory Manager - Minneapolis Metro Area — Accuserve Solutions",
+    "url": "https://himalayas.app/companies/accuserve-solutions/jobs/territory-manager-minneapolis-metro-area?utm_source=api",
+    "text": "Territory-Manager, Construction-Project-Manager, Regional-Sales-Manager, Field-Operations-Manager, Network-Contracting-Manager. Although this position is remote, qualified candidates must reside and work in the Minneapolis, MN Metro area Who Is Accuserve: Accuserve is a Managed Repair Experience Company, unifying and humanizing the experience for people simply trying to take care of the things they treasure most. As an integrated community of claims and restoration experts, we're redefining how smart, unified, and human the experience can be to fix what matters most to people in extreme times of need. We are builders, innovators, community leaders, facilitators, connectors, dreamers, keepers"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Security Engineer — WRS Health",
-    "url": "https://himalayas.app/companies/wrs-health/jobs/security-engineer-4930776637?utm_source=api",
-    "text": "Security-Engineer, Application-Security-Engineer, Cloud-Security-Engineer, Product-Security-Engineer. About WRS Health WRS Health builds an Electronic Health Records (EHR) system that medical practices rely on every day to care for patients. Our platform runs on Linux servers in AWS with a PHP application stack, and it holds some of the most sensitive data there is: protected health information. We are now investing heavily in AI agents that work alongside clinicians and staff. That shift opens new ground for our product and new attack surfaces for our security program. We are hiring a Security Engineer to help us protect both. The role As our Security Engineer, you will find and fix securit"
+    "title": "Ga Interpreter — LanguageLine Solutions",
+    "url": "https://himalayas.app/companies/languageline-solutions/jobs/ga-interpreter?utm_source=api",
+    "text": "Interpreters, Telephone-Interpreter, Bilingual-Interpreter. LanguageLine Solutions is Hiring! At LanguageLine, we strive for a world in which language and cultural barriers no longer exist. Use your language skills to dramatically improve the lives of limited-English speakers, as well as the Deaf and Hard-of-Hearing. Even better, you can do this while working from your own home. LanguageLine has been certified as a Great Place to Work, and is regularly listed as one of America’s top work-from-home employers. Our interpreters serve clients across numerous industries, including health care, 911, first responders, education, government agencies, and all walks of business. As an interpreter, you"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Corporate Paralegal — Integral Consulting Inc.",
-    "url": "https://himalayas.app/companies/integral-consulting-inc/jobs/corporate-paralegal?utm_source=api",
-    "text": "Corporate-Paralegal, Transactional-Paralegal, Legal-Assistant, Contracts-Specialist. About You You are a corporate paralegal with 5 or more years of experience serving in-house corporate legal teams and contracts departments; supporting corporate compliance and governance, contracts compliance, engineering entity compliance, transactional legal work, and in-house litigation support; and integrating newly acquired entities. As a corporate paralegal, you possess a diverse practice area and are familiar with construction, engineering, and government contracts, and legal operations. You understand how to support the contracts team and internal non-legal stakeholders and communicate effectively t"
+    "title": "SB-039 Spanish Interpreter - Ontario, CA — Hanna Interpreting Services LLC",
+    "url": "https://himalayas.app/companies/hanna-interpreting-services-llc/jobs/sb-039-spanish-interpreter-ontario-ca?utm_source=api",
+    "text": "Spanish-Interpreter, Freelance-Interpreter, Medical-Interpreter, Legal-Interpreter, Conference-Interpreter. Hanna Interpreting Services LLC is a language service provider that connects bilingual and multilingual individuals with potential opportunities to serve as a freelance interpreter or translator. Our mission is to bridge the communication gap for those in need through excellent and compassionate language services. Hanna is seeking bilingual and multilingual individuals to operate as freelance interpreters in a 1099 Independent Contractor role. As an interpreter, you make a positive contribution to society in support of language access for everyone, regardless of their proficiency with "
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior iOS developer — Tangem AG",
-    "url": "https://himalayas.app/companies/tangem-ag/jobs/senior-ios-developer-119814532?utm_source=api",
-    "text": "iOS-Developer, Mobile-Software-Engineer, Fintech-Mobile-Developer, Blockchain-Mobile-Developer. Tangem is a blockchain technology company founded in 2017, headquartered in Zug, Switzerland, with branches in North America, Eastern Europe, and APAC. We make a smartcard-based hardware cold wallet and the mobile app that comes with it: it is used in 220 countries, and a single wallet supports thousands of tokens across dozens of blockchains. About the project The Tangem iOS app is a self-custodial crypto wallet that works with Tangem hardware cards over NFC and with mobile-only wallets. It covers the full product surface: multi-chain balances and transactions for dozens of networks, token swaps,"
+    "title": "LATAM - Bilingual Follow-up Specialist — HYPR Service",
+    "url": "https://himalayas.app/companies/hypr-service/jobs/latam-bilingual-follow-up-specialist?utm_source=api",
+    "text": "Bilingual-Sales, Lead-Qualification-Specialist, Real-Estate-Sales, Inbound-Sales-Representative, Follow-Up-Specialist. Job Description: Bilingual Follow-Up Specialist (FUS) Location: Remote (LATAM / Global) Schedule: Monday–Friday, 9:00 AM–6:00 PM EST Employment Type: Full-Time Compensation: $6.00 – $7.00/hour + $200 SPIFF per closed deal found About the Role We are a growing real estate investment company looking for a motivated, bilingual Follow-Up Specialist (FUS) to be the first point of contact for incoming seller leads. In this role, you will handle warm inbound calls, conduct structured discovery conversations, qualify motivated homeowners, and pass qualified, ready-to-close opportuni"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "R.E.M.O.T.O Asesor de Cross Selling y ATC /Full Time/Comisiones ilimitadas - Lim — MDY",
-    "url": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-asesor-de-cross-selling-y-atc-full-time-comisiones-ilimitadas-lim?utm_source=api",
-    "text": "Telesales-Representative, Call-Center-Representative, Customer-Service, Cross-Selling-Advisor. Somos MDY , empresa Call Center con 29 años en el rubro de las Telecomunicaciones, actualmente buscamos: Teleoperadores telefónicos para nuestra campaña CLARO CROSSELING Y ATC para sumarse a su equipo de trabajo en modalidad FULL TIME – TURNO TARDE 12:00 pm a 9:00 pm y 1:00 pm a 10:00 pm REQUISITOS: Mayores de 18 años (requisito indispensable). Secundaria completa. Con experiencia de 2 meses (formal o informal) Contar con herramientas de trabajo propias: PC o Laptop con MÍNIMO 8GB de RAM (Demostrable). Sistema operativo Windows 11 PR O (Demostrable) Conexión a internet cablead a (no Wi-Fi). Headset"
+    "title": "Remote Evening Body Radiologist - Radiology Partners Houston — Radiology Partners",
+    "url": "https://himalayas.app/companies/radpartners-avature/jobs/remote-evening-body-radiologist-radiology-partners-houston?utm_source=api",
+    "text": "Body-Imaging-Radiologist, Radiology, Diagnostic-Radiology, Body-Imaging, Clinical-Body. General information Press space or enter keys to toggle section visibility Job Title Remote Evening Body Radiologist - Radiology Partners Houston Functional Area Clinical - Body City Remote Work Location Type Remote State TX Employment Type Full-time (30+ hrs/week)/FULLTIME Description &amp; Requirements Press space or enter keys to toggle section visibility Position Description &amp; Requirements Radiology Partners Houston is a physician-led, subspecialty-focused radiology practice serving one of the nation’s largest and most dynamic healthcare markets. Known for its collaborative culture, strong clinica"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Vice President, Strategic Advisory Services — CorroHealth",
-    "url": "https://himalayas.app/companies/corrohealth/jobs/vice-president-strategic-advisory-services?utm_source=api",
-    "text": "Healthcare-Consultant, Revenue-Cycle-Consultant, Healthcare-Analytics-Consultant, Hospital-Finance-Advisor. About Us: Our purpose is to help clients exceed their financial health goals. Across the reimbursement cycle, our scalable solutions and clinical expertise help solve programmatic needs. Enabling our teams with leading technology allows analytics to guide our solutions and keeps us accountable achieving goals. We build long-term careers by investing in YOU. We seek to create an environment that cultivates your professional development and personal growth, as we believe your success is our success. JOB SUMMARY: About CorroHealth : CorroHealth is the leading provider of clinically led he"
+    "title": "Japanese Interpreter Role — AsiaLocalize",
+    "url": "https://himalayas.app/companies/asialocalize/jobs/japanese-interpreter-role?utm_source=api",
+    "text": "Japanese-Interpreter, Interpreters, Localization-Specialist, Translator. Company Overview AsiaLocalize provides professional translation and interpretation services to help businesses expand into global markets. With a network of skilled linguists and advanced technology, we ensure accurate and culturally relevant communication across various industries. Role Overview We are hiring Japanese OPI/VRI Interpreters to provide remote interpretation services. The role involves facilitating clear and professional communication between Japanese and English speakers while maintaining confidentiality and cultural accuracy. Responsibilities Provide real-time, accurate interpretation for various setting"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Case/Contract Management Services Associate IV — Conduent",
-    "url": "https://himalayas.app/companies/conduent/jobs/case-contract-management-services-associate-iv?utm_source=api",
-    "text": "Case-Management-Associate, Document-Retrieval-Specialist, Records-Management-Specialist, Litigation-Support-Specialist, Contract-Management-Associate. Case/ Contract Management Services Associate IV Pay rate $21/per hour Remote Schedule 8:00 am - 6:00 pm (8.5 hour workday with a flexible start time) We are seeking a detail-oriented and organized Case / Contract Management Services Associate IV to join our Search and Retrieval team. In this role, you will support GMLS and EA by locating, retrieving, organizing, and processing engineering and technical documentation from electronic and physical repositories. The ideal candidate has strong research and analytical skills, excellent attention to "
+    "title": "Oracle Cloud Procure-to-Pay Consultant (1670) — Highstreet",
+    "url": "https://himalayas.app/companies/highstreet/jobs/oracle-cloud-procure-to-pay-consultant-1670?utm_source=api",
+    "text": "Oracle-Cloud-Consultant, Procure-To-Pay-Consultant, ERP-Consultant, Functional-Consultant, Oracle-Financials-Consultant. Highstreet / Graviton Consulting is seeking a full-time Oracle Cloud Procure-to-Pay (P2P) Consultant to join our Managed Services team. We are considering experience in either PeopleSoft or Oracle E-Business Suite (Oracle EBS) as well. This role will support and advise clients across their Oracle Cloud Financials environment, with a primary focus on Procure-to-Pay processes, including Purchasing, Payables, Supplier Management, Expenses, and related integrations. We are seeking a seasoned functional consultant who can serve as a trusted client advisor, resolve production is"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Enterprise Productivity & Performance Consultant — Accenture",
-    "url": "https://himalayas.app/companies/accenture/jobs/enterprise-productivity-performance-consultant?utm_source=api",
-    "text": "Consultant, Business-Strategy-Consultant, Transformation-Consultant, Operations-Consultant, Performance-Improvement-Consultant. Why Enterprise Productivity &amp; Performance? In today's environment, CEOs, boards, and investors are under increasing pressure to deliver sustainable growth while improving productivity, expanding margins, and funding future innovation. Enterprise leaders are navigating a complex landscape shaped by economic uncertainty, disruptive technologies, evolving customer expectations, and the rapid acceleration of AI. The organizations that outperform are those that can simultaneously optimize performance, reinvest in strategic priorities, and create long-term enterprise "
+    "title": "Associate Programmatic Media Trader — EVERSANA",
+    "url": "https://himalayas.app/companies/eversana/jobs/associate-programmatic-media-trader?utm_source=api",
+    "text": "Programmatic-Trader, Digital-Media-Trader, Programmatic-Media-Buyer. WHAT DOES AN ASSOCIATE PROGRAMMATIC TRADER DO? THE POSITION: The Associate Programmatic Trader will join our in-house programmatic team, which is within the media team. The Associate Programmatic Trader's primary role is to operate in-platform, executing campaigns that have been planned in partnership with the Programmatic Trader, Manager or other senior leader on the team. The Associate Programmatic Trader is responsible for executing, managing and optimizing that work through the project lifecycle with varying input from the senior programmatic team. The Associate Programmatic Trader must have a strong attention to detail"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior Coder - Surgical — Providence",
-    "url": "https://himalayas.app/companies/providence/jobs/senior-coder-surgical?utm_source=api",
-    "text": "Medical-Coder, Clinical-Coder, Coding-Specialist. The Senior Coder is responsible for performing coding audits and review of outpatient provider services to support coding optimization and compliance for the medical group. This is an entry level position supporting multiple specialties across the medical group with coding for evaluation and management and procedural services. In addition to the audit and review work, the Senior Coder will work side by side with outpatient providers providing ongoing feedback, coaching, and support with the code entry process, documentation, ICD-9, ICD-10, and HCC coding in alignment with current medical group reimbursement requirements. The Senior Coder work"
+    "title": "Strategic Account Executive — Unilever",
+    "url": "https://himalayas.app/companies/unilever/jobs/strategic-account-executive?utm_source=api",
+    "text": "Strategic-Account-Executive, Account-Executive, Sales-Manager, Channel-Sales-Manager. MAIN JOB PURPOSE: The Strategic Account Executive would be required to drive sales and distribution for the company products and manage his allocated territory and the customer. Would be required to drive sales and distribution for the company products and manage his allocated territory and the customer. JOB SUMMARY (JOB DESCRIPTION) • Minimum 3-5 years of experience in General Trade, Channel Sales experience, ROI calculations and distributor handling. • Achieve sales targets through visiting market, driving sales and understanding RS system, while understanding the current situation of the company. • Analy"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Pessoa Engenheira de Soluções Braze | Inglês Fluente — Pmweb",
-    "url": "https://himalayas.app/companies/pmweb/jobs/pessoa-engenheira-de-solucoes-braze-ingles-fluente?utm_source=api",
-    "text": "Solutions-Engineer, Braze-Solutions-Engineer, Technical-Solutions-Consultant, Customer-Solutions-Engineer. Estamos em busca de uma pessoa que será a referência técnica em Braze para nossos clientes, conectando conhecimento tecnológico, visão consultiva e foco em resultados. Essa pessoa terá um papel estratégico na compreensão dos desafios de cada negócio, na identificação de oportunidades e no desenho de soluções personalizadas e viáveis. Também será responsável por acompanhar as implementações, garantindo a evolução das soluções e potencializando os resultados dos clientes. A atuação envolve contato direto com clientes internacionais, incluindo a condução de processos de discovery, desenho "
+    "title": "Front End Web Developer — AMS PSR",
+    "url": "https://himalayas.app/companies/ams-psr/jobs/front-end-web-developer?utm_source=api",
+    "text": "Front-End-Developer, Frontend-Engineer, Web-Developer. On behalf of ONS , we are looking for a Front End Web Developer (INSIDE IR35) for a 9 Months contract based REMOTELY / in LONDON . The Office for National Statistics (ONS) is the UK’s largest producer of official statistics, covering a range of key economic, social and demographic topics. These include measuring changes in the value of the UK economy, estimating the size, geographic distribution and characteristics of the population, and providing indicators of price inflation, employment, earnings, crime and migration. As a Front End Web Developer, your main responsibilities will be: Design, run, test and improves software that meets th"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Engenheiro de Dados I - Estratégia de Dados | Grupo Autoglass — Grupo Autoglass Engenharia",
-    "url": "https://himalayas.app/companies/grupo-autoglass-engenharia/jobs/engenheiro-de-dados-i-estrategia-de-dados-grupo-autoglass?utm_source=api",
-    "text": "Data-Engineer, Big-Data-Engineer, Data-Pipeline-Engineer, ETL-Engineer, Analytics-Engineer. Olá! Já imaginou construir sua carreira em uma empresa com mais de 6.000 colaboradores, que acredita no potencial das pessoas e investe continuamente em desenvolvimento, inovação e excelência? Estamos em busca de um(a) Engenheiro de Dados I para fortalecer nossa equipe e contribuir com a transformação e integração de dados, garantindo consistência e suporte às análises da empresa. Se você se identifica com esse propósito e busca um ambiente desafiador, inovador e cheio de oportunidades para evoluir, queremos conhecer você. Venha fazer parte dessa história e crescer com a gente! Desenvolver e manter pi"
+    "title": "Personal Lines Client Account Manager — Brown & Brown Insurance",
+    "url": "https://himalayas.app/companies/brown-brown-insurance/jobs/personal-lines-client-account-manager?utm_source=api",
+    "text": "Personal-Lines-Account-Manager, Client-Account-Manager, Insurance-Account-Manager, Data-Entry-Specialist. Built on meritocracy, our unique company culture rewards self-starters and those who are committed to doing what is best for our customers. Brown &amp; Brown is seeking a Personal Lines Client Account Manager/Data Entry Specialist to join our growing team. This position supports Personal Lines Client Account Managers with daily administrative and client service functions, including accurate data entry, customer assistance, client tracking, and electronic recordkeeping. The ideal candidate is organized, detail-oriented, and comfortable working in a fast-paced, multitasking environment. Ho"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa — MDY",
-    "url": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-crosseling-turno-tarde-gana-s-1830-trabaja-desde-casa-6919086989?utm_source=api",
-    "text": "Telemarketing-Representatives, Sales, Call-Center-Representative, Customer-Service. ¡BUSCAMOS EL MEJOR TALENTO! ÚNETE AL EQUIPO DE CLARO PERÚ Somos MDY , Call Center con más de 28 años en el rubro de las Telecomunicaciones. FUNCIONES Responder las llamadas, brindar información y cerrar ventas sobre los servicios de Claro Perú REQUISITOS: Equipo propio para trabajar desde casa: Laptop o PC + Headset + Camara web Memoria Ram 8 GB + Windows 11 pro + Procesador Intel de 6ta gen (i3 - i5 - i7) HORARIO - FULL TIME PM: Lunes a Domingos:12 pm - 9 pm / 1 pm - 10 pm Descanso Rotativo: 1 día semanal (planificado mensualmente) OFRECEMOS: Gana S/1830 mensual!!! Sueldo Fijo Bono de Homeoffice Comisiones i"
+    "title": "Senior Technical Support Lead (6 Month Fixed-Term) — Oura Health Ltd",
+    "url": "https://himalayas.app/companies/oura-health-ltd/jobs/senior-technical-support-lead-6-month-fixed-term?utm_source=api",
+    "text": "Technical-Support-Lead, Technical-Support-Specialist, Hardware-Support-Lead, Support-Operations-Lead. Our mission at ŌURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team members have"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "IG Data Support Analyst — Opensity solutions",
-    "url": "https://himalayas.app/companies/opensity-solutions/jobs/ig-data-support-analyst?utm_source=api",
-    "text": "Junior-Data-Support-Analyst, Information-Governance-Analyst, Data-Migration-Analyst, Technical-Support-Analyst, Service-Desk-Analyst. About Us: Opensity Solutions is the largest tech‑enabled managed services organization serving leading law firms, financial institutions and professional services firms. At Opensity, we provide integrated operational platforms, automation and advisory services that enable clients to modernize operating models, reduce cost and accelerate growth. Our capabilities include IT and technology solutions, document processing and administrative support, marketing and communications, billing and AP/AR services, records and information governance, workflow automation, co"
+    "title": "Principal Security Engineer — Wilson Sonsini Goodrich & Rosati",
+    "url": "https://himalayas.app/companies/wilson-sonsini-goodrich-rosati/jobs/principal-security-engineer?utm_source=api",
+    "text": "Security-Engineering, Infosec, Cybersecurity, Incident-Response, SOC-Analyst. Wilson Sonsini is the premier legal advisor to technology, life sciences, and other growth enterprises worldwide. We represent companies at every stage of development, from entrepreneurial start-ups to multibillion-dollar global corporations, as well as the venture firms, private equity firms, and investment banks that finance and advise them. The firm has approximately 1,100 attorneys in 17 offices: 13 in the U.S., two in China, and two in Europe. Our broad spectrum of practices and entrepreneurial spirit allow exceptional opportunities for professional achievement and career growth. Essential Duties and Responsib"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Staff Software Engineer - Backend — Agiloft",
-    "url": "https://himalayas.app/companies/agiloft/jobs/staff-software-engineer-backend-4161993409?utm_source=api",
-    "text": "Software-Engineer, Backend-Engineer, Principal-Software-Engineer, Platform-Engineer. As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations around the world trust Agilof"
+    "title": "Engenheiro(a) de Soluções Sênior | FDE – AI Agent Engineer — BRQ",
+    "url": "https://himalayas.app/companies/brq/jobs/engenheiro-a-de-solucoes-senior-fde-ai-agent-engineer?utm_source=api",
+    "text": "AI-Agent-Engineer, Solutions-Engineer, Generative-AI-Engineer, Machine-Learning-Engineer, Artificial-Intelligence-Engineer. Sobre a vaga Engenheiro(a) de Soluções Sênior | FDE – AI Agent Engineer para atuar em um projeto estratégico de alta complexidade técnica no segmento financeiro, com foco em Inteligência Artificial Generativa, desenvolvimento e orquestração de agentes de IA aplicados à Cyber Security . O profissional será responsável pela construção de soluções inteligentes capazes de apoiar investigações, analisar contextos técnicos e operacionais e recomendar ações relacionadas à segurança cibernética, utilizando Large Language Models (LLMs), arquiteturas multiagentes, RAG e integraçõ"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "ABM & Demand Generation Manager — Drips",
-    "url": "https://himalayas.app/companies/drips/jobs/abm-demand-generation-manager?utm_source=api",
-    "text": "Demand-Generation-Manager, Account-Based-Marketing-Manager, Lifecycle-Marketing-Manager, Marketing-Automation-Manager, Growth-Marketing-Manager. ABM &amp; Demand Generation Manager Reports To: VP of Marketing Position Overview This role builds the nurture and air cover that keep Drips ' target accounts engaged while Sales works them. Content, customer proof, events, PR, and product stories are already being produced across the team. You turn that work into programs across email, ABM, web, and paid that stay in front of the right health plan, higher education, and property and casualty insurance accounts. This is a hands-on individual contributor role for someone who has done this before and "
+    "title": "Attorney Sales Representative — First American",
+    "url": "https://himalayas.app/companies/first-american/jobs/attorney-sales-representative?utm_source=api",
+    "text": "Sales, Business-Development-Representative, Account-Executive, Commercial-Real-Estate-Agent. Who We Are Join a team that puts its People First! As a member of First American 's family of companies, National Commercial Services provides single-point service for simple to multi-property/multi-state national commercial real estate transactions. Since 1889, First American (NYSE: FAF) has held an unwavering belief in its people. They are passionate about what they do, and we are equally passionate about fostering an environment where all feel welcome, supported, and empowered to be innovative and reach their full potential. Our inclusive, people-first culture has earned our company numerous accol"
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior AI Product Manager — Madison Reed Hair Color Bar",
-    "url": "https://himalayas.app/companies/madison-reed-hair-color-bar/jobs/senior-ai-product-manager?utm_source=api",
-    "text": "AI-Product-Manager, Product-Manager, Technical-Program-Manager, AI-Program-Manager. Company: Madison Reed Location: Austin preferred, remote US considered Reports to: SVP of Digital Product, Technology &amp; AI Compensation: $170,000 to $190,000 About the role Madison Reed is putting AI to work in two places: the features our customers use and the workflows our teams run every day. We need one person to own the delivery of both. You will turn our AI roadmap into launched products, keep what is already running healthy, and make sure all of it is secure. You will work daily with our AI engineers and with the product, customer experience and operations teams they build for. You don’t need to wr"
+    "title": "Lead Digital Commerce Architect — STAFFVIRTUAL",
+    "url": "https://himalayas.app/companies/staffvirtual/jobs/lead-digital-commerce-architect?utm_source=api",
+    "text": "Digital-Commerce-Architect, E-Commerce-Solutions-Architect, E-Commerce-Engineer, E-Commerce-Platform-Engineer, Technical-Architect. Job Title: Lead Digital Commerce Architect (Remote) Overview: The Lead Digital Commerce Architect will build one global digital commerce platform across more than 20 production stores in the US and UK/EU, and make AI-enabled teamwork the standard way we plan, build, run and improve it. Our approach is one platform: common base themes and a shared back end, developed once, deployed everywhere and tuned to each store through configuration. You will be a player-coach and architectural point of contact: writing production code, mentoring our digital commerce teams, "
   },
   {
     "source": "himalayas",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Marketing Strategy & Operations Consultant — Opensity solutions",
-    "url": "https://himalayas.app/companies/opensity-solutions/jobs/marketing-strategy-operations-consultant?utm_source=api",
-    "text": "Marketing-Consultant, Marketing-Operations-Consultant, Business-Development-Consultant, Management-Consultant, Strategy-Consultant. About Us: Opensity Solutions is the largest tech‑enabled managed services organization serving leading law firms, financial institutions and professional services firms. At Opensity, we provide integrated operational platforms, automation and advisory services that enable clients to modernize operating models, reduce cost and accelerate growth. Our capabilities include IT and technology solutions, document processing and administrative support, marketing and communications, billing and AP/AR services, records and information governance, workflow automation, cons"
+    "title": "Specialty Clinical Pharmacist — Longitude Rx, LLC",
+    "url": "https://himalayas.app/companies/longitude-rx-llc/jobs/specialty-clinical-pharmacist?utm_source=api",
+    "text": "Specialty-Pharmacist, Clinical-Pharmacist, Pharmacist, Oncology-Pharmacist. Joining Longitude Rx means stepping into an exciting chapter with an early-stage company that’s boldly reshaping the future of specialty pharmacy. We are building innovative solutions that empower health systems, reduce barriers to care, and improve the lives of patients. As part of our mission-driven team, you’ll have the opportunity to make a direct impact, helping reimagine how specialty pharmacy serves providers and patients. This position requires an active Pharmacist license in the state of residence and the ability to obtain an Arizona or Texas license within 90 days of employment. Position Summary We are seek"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Coinbase: Manager, SEC Reporting",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-sec-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good en"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Mercury: Senior Data Scientist - Growth",
+    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In the 1840s, Charles Babbage and Ada Lovelace worked on an early version of the computer known as the “Analytics Engine”. In the words of computing historian Doron Swade, “What Lovelace saw...was that numbers could represent entities other than quantity” and together they laid the foundation for general-purpose computing. While much has changed since then, the importance of numbers in building great technology remains. We’re looking for Data Scientists who can help us build our analytics engi"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Clover Health: Senior Software Engineer, Agentic AI",
+    "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: Remote - USA Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other's growth. We are looking for a senior software engineer to make Counterpart Health's existi"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Databricks: Solutions Architect - Digital Native Business (DNB)",
+    "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-dnb?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: Remote - California; San Francisco, California Solutions Architect (L5) FEQ128R74 The Role As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are developing a technical specialization (archetype) and are recognized within your team for depth in a specific domain. The I"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Databricks: Solutions Architect - Consumer Packaged Goods (CPG)",
+    "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-consumer-packaged-goods-cpg?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: Connecticut; Delaware; Florida; Maryland; New Jersey; Northeast - United States; Remote - Georgia; Remote - New York; Remote - North Carolina; Remote - Pennsylvania; Remote - Virginia; Remote - Washington D.C.; South Carolina; Southeast - United States Solutions Architect (L5) The Role As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Datab"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Celonis: Client Value Partner, Electrical & Industrial Manufacturing",
+    "url": "https://weworkremotely.com/remote-jobs/celonis-client-value-partner-electrical-industrial-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: Remote, US, Ohio Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Bybit: TradFi Solution Expert",
+    "url": "https://weworkremotely.com/remote-jobs/bybit-tradfi-solution-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "text": "Headquarters: Abu Dhabi, UAE; APAC - Remote; Kuala Lumpur, Malaysia About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experience"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Mercury: Senior Data Scientist - Credit and Lending ML",
+    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-data-scientist-credit-and-lending-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States About a week before Hurricane Sandy made landfall, the two leading forecast models flatly disagreed: the American one carried the storm safely out into the Atlantic, the European one turned it hard left into New Jersey. The European model wasn't running a better simulation, it was running an ensemble. Hundreds of thousands of people were evacuated on the strength of the spread in forecast distribution, days before any single forecast could have justified moving them, and on October 29th, 2012,"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Sezzle: Privacy Manager",
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-privacy-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: United States, Remote About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an in"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Coinbase: International Expansion Operations Associate",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-international-expansion-operations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: Remote - UK Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good eno"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Maven Clinic: Staff Software Engineer, Identity Platform",
+    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform,"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Maven Clinic: Staff Software Engineer, Backend Engineering",
+    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "text": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform,"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Reddit: Engineering Manager, Brand Safety & Verification",
+    "url": "https://weworkremotely.com/remote-jobs/reddit-engineering-manager-brand-safety-verification?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "text": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com. The Brand Safety and Verification team is responsible for Brand Safety and third-party measurement systems at"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "OKX: General Manager, Southeast Asia",
+    "url": "https://weworkremotely.com/remote-jobs/okx-general-manager-southeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "text": "Headquarters: Southeast Asia (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Thi"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Clover Health: Senior Software Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions. We are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with developers, data scientists, healthcare professionals, and product managers to build tools that improve"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Clover Health: Senior Software Developer (R&D) - Canada",
+    "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-r-d-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+    "text": "Headquarters: Remote - Canada At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&D organization operates with high autonomy, fast delivery cadence, and a bias toward AI-native development: empowered individuals own business outcomes, not tasks. We are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build tools that drive real change in healthcare. You won't just write code to spec — you'll understan"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "LiveKit: Staff Developer Advocate – Content",
+    "url": "https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: United States (Remote) About LiveKit LiveKit makes the infrastructure developers use to build voice AI agents. Our platform covers building, testing, deploying, scaling, and monitoring agents in production. Since 2021, LiveKit has powered voice AI apps for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of other companies, handling billions of calls each year. About You LiveKit is real-time media infrastructure. Developers use it for WebRTC and voice AI agents when they're building something that has to hold up at scale, so our content has to go deep. We're looking for "
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "BeyondTrust: Staff Software Development Engineer - Windows Endpoint",
+    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: Remote Canada | Remote United States Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected. We take care of our employees so they can take care of our customers. Customers who come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together. The Role As Staff Software Development Engineer, you'll be the Windows kernel authority for the runtime enforcement layer o"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Clover Health: Senior Software Developer - Canada",
+    "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "text": "Headquarters: Remote - Canada This posting is for an existing vacancy. At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions. We are looking for a Senior Software Developer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build t"
   },
   {
     "source": "weworkremotely",
@@ -1435,161 +1603,33 @@
     "source": "weworkremotely",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Maven Clinic: Staff Software Engineer, AI/ML",
-    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform,"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Upgrade: Director, Credit Risk, HELOC",
-    "url": "https://weworkremotely.com/remote-jobs/upgrade-director-credit-risk-heloc?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: Atlanta; United States (Remote) Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42 billion in consumer credit. With a relentless focus on improving our customers' financial well-being, we build products that put more money in their pocket and support their journey toward a better financial future. We’re backed by some of the most prominent technology investors and were most recently valued at $7.3B. We’re consistently recognized for our collaborative and inclus"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Coinbase: Internal Audit Senior Associate, Operations & Compliance",
-    "url": "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good en"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Nagarro: Associate Principal Engineer - SAP FICO Consultant",
-    "url": "https://weworkremotely.com/remote-jobs/nagarro-associate-principal-engineer-sap-fico-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: Remote, Remote, Canada Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleagues. That is where you come in! Job Description Role - SAP FICO Consultant Location – Remote, Canada Employment type - Full-time Employee Job O"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "EVERSANA: Email Marketing Operations Assistant - Salesforce Marketing Cloud experience REQUIRED - No 3rd party candidates",
-    "url": "https://weworkremotely.com/remote-jobs/eversana-email-marketing-operations-assistant-salesforce-marketing-cloud-experience-required-no-3rd-party?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: Remote, OR, United States Company Description At EVERSANA, we are proud to be a Great Place to Work across the globe. We’re fueled by our vision to create a healthier world. How? Our global team of more than 6,000 employees is committed to creating and delivering next-generation commercialization services to the life sciences industry. We are grounded in our cultural beliefs and serve more than 650 clients ranging from innovative biotech start-ups to established pharmaceutical companies. Our products, services and solutions help bring innovative therapies to the market and suppor"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Databricks: Senior Staff Security Assurance Engineer - Public Sector",
-    "url": "https://weworkremotely.com/remote-jobs/databricks-senior-staff-security-assurance-engineer-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: Remote - Virginia; Remote - Washington D.C.; United States RDQ427R604 While candidates in the listed location(s) are encouraged for this role, candidates in other (US) locations will be considered. As a Senior Staff Security Assurance Engineer on the Databricks Public Sector Security Assurance team, you will set the direction for how Databricks earns and keeps the trust of U.S. public sector customers. You will lead the most complex, mission-critical authorization efforts in our public sector portfolio, from leading the CJIS compliance program to modernizing how we deliver contin"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Instacart: Insights Lead, Instacart Business",
-    "url": "https://weworkremotely.com/remote-jobs/instacart-insights-lead-instacart-business?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Mercury: Senior and Staff Data Scientist - Credit and Lending ML",
-    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-and-staff-data-scientist-credit-and-lending-ml?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States About a week before Hurricane Sandy made landfall, the two leading forecast models flatly disagreed: the American one carried the storm safely out into the Atlantic, the European one turned it hard left into New Jersey. The European model wasn't running a better simulation, it was running an ensemble. Hundreds of thousands of people were evacuated on the strength of the spread in forecast distribution, days before any single forecast could have justified moving them, and on October 29th, 2012,"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Bybit: Principal Security Operation Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/bybit-principal-security-operation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-    "text": "Headquarters: APAC - Remote; Kuala Lumpur, Malaysia About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Bybit: Payment BD Lead",
-    "url": "https://weworkremotely.com/remote-jobs/bybit-payment-bd-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-    "text": "Headquarters: APAC - Remote; LATAM - Remote; Middle East - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences "
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Galileo: Manager, Licensing and Credentialing",
-    "url": "https://weworkremotely.com/remote-jobs/galileo-manager-licensing-and-credentialing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: Remote, United States About Us Galileo is a team-based medical practice working to improve the quality and affordability of health care for all. Operating across 50 states, Galileo offers high-touch, data-driven, multi-specialty, longitudinal care to diverse and complex patients—on the phone, in the home, and everywhere in between. Regional and national health plans, employers, and Fortune 500 organizations trust Galileo as the leading solution to improve population health. Founded by Dr. Tom X. Lee, the healthcare pioneer behind One Medical and Epocrates, Galileo is a team of le"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Maven Clinic: Senior Software Engineer, Backend Engineering",
-    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "text": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform,"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Coinbase: Inbound Specialist II, Premium & Wealth",
-    "url": "https://weworkremotely.com/remote-jobs/coinbase-inbound-specialist-ii-premium-wealth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: Remote - Singapore Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “g"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "BeyondTrust: Staff Site Reliability Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself. The Role We are seeking a Staff Site Reliability Engineer (SRE) to lead the evolution of the Password Safe platform, infrastructure, "
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Upstart: Senior Backend Software Engineer, Personal Loans",
-    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "text": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using mo"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "GitLab: Corporate Development Director",
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-corporate-development-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their dai"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "OKX: Senior Compliance Manager, Derivatives Trade Reporting",
-    "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-    "text": "Headquarters: Remote Roles - EMEA Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things "
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "OKX: Senior Compliance Analyst",
-    "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-    "text": "Headquarters: Argentina (Remote) Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things D"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "BeyondTrust: Sr Software Development Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "text": "Headquarters: Remote Canada | Remote Unites States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself. The Role BeyondTrust is seeking a Senior Software Development Engineer to help build NHI Governance. NHI Governance is the Pathfinder"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
     "title": "Ignition, Inc.: MSP Mac Help Desk Guru (work from home)",
     "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "text": "Headquarters: ignitionit.com URL: https://ignitionit.com Fully Remote · Work from home · Full-time (Eastern or Pacific time zones) · Apple-first TL;DR ignitionit.com is a seasoned, Apple-first MSP — in business for almost 30 years — and we're hiring a Help Desk Technician to be the friendly, capable first voice our clients reach when something isn't working. This position is a remote, work-from-home, full-time role. We've written this as a junior-to-mid-level job description because that's where most great people start on our team. But if you're more seasoned — comfortable in identity, MDM, or"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Keeper Security: Community Manager",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-community-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "text": "Headquarters: Remote, US Keeper Security is hiring a creative, strategic Community Manager to strengthen Keeper’s presence across social media, community forums, our company website, online review platforms and other related channels. This role will help shape how people experience Keeper as a company, building authentic connections with the public, customers, partners, employees and prospects. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area. Keeper’s cybersecurity software is trusted by mill"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Zscaler: Transformation Architect - Northern Europe",
+    "url": "https://weworkremotely.com/remote-jobs/zscaler-transformation-architect-northern-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "text": "Headquarters: Remote - Sweden Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterpri"
+  },
+  {
+    "source": "weworkremotely",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "UV Cyber: Splunk Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/uv-cyber-splunk-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "text": "Headquarters: Remote We are hiring for a Cyber Security Analyst/Engineer to join forces with a team supporting one of our Federal customers. They will assist in implementing Federal risk and compliance standards in a Splunk Cloud environment. The primary focus is implementing and tailoring the premium Splunk apps created by Qmulos. This includes onboarding and normalizing new data sources for CIM compliance and populating data models. The Analyst will use data collected from a variety of cyber defense tools to analyze events that occur within their environments for the purpose of mitigating th"
   },
   {
     "source": "weworkremotely",
@@ -1722,26 +1762,18 @@
   {
     "source": "weworkremotely",
     "lane": "role",
-    "group": "ai_ml",
-    "title": "LiveKit: Senior Data Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/livekit-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "text": "Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. About You Most data engineering roles stop at the warehouse. Someone else runs the clusters, someone else owns the streams, and you move rows from A to B. Th"
+    "group": "product",
+    "title": "Bybit: EU Product Operations Expert - Assets & Liquidity",
+    "url": "https://weworkremotely.com/remote-jobs/bybit-eu-product-operations-expert-assets-liquidity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "text": "Headquarters: Europe - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a gl"
   },
   {
     "source": "weworkremotely",
     "lane": "role",
-    "group": "ai_ml",
-    "title": "Unisys: Systems Engineer - Incident Response Support Team (OVERNIGHT SHIFT)",
-    "url": "https://weworkremotely.com/remote-jobs/unisys-systems-engineer-incident-response-support-team-overnight-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "text": "Headquarters: USA Remote What success looks like in this role: Job Description Summary: Incident Response and Backup Support Team: The Enterprise Associate supports and maintains servers and/or host infrastructures. This includes responding to service outages, maintenance activities, and operational issues, while serving as an escalation point for documented server and workload automation problems beyond the knowledge of other technical support staff. As part of an SRE Model team, the role will support Avamar Backups, BMC Control-M L1 operations, Windows Server troubleshooting and remediation "
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "Unisys: System Engineer - Incident Response Support Team",
-    "url": "https://weworkremotely.com/remote-jobs/unisys-system-engineer-incident-response-support-team?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "text": "Headquarters: USA Remote What success looks like in this role: Job Description Summary: Incident Response and Backup Support Team: The Enterprise Associate supports and maintains servers and/or host infrastructures. This includes responding to service outages, maintenance activities, and operational issues, while serving as an escalation point for documented server and workload automation problems beyond the knowledge of other technical support staff. As part of an SRE Model team, the role will support Avamar Backups, BMC Control-M L1 operations, Windows Server troubleshooting and remediation "
+    "group": "product",
+    "title": "NVIDIA: Senior System Software Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "text": "Headquarters: US, CA, Remote NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environme"
   },
   {
     "source": "weworkremotely",
@@ -1766,14 +1798,6 @@
     "title": "Model N: Sr. Product Manager",
     "url": "https://weworkremotely.com/remote-jobs/model-n-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "text": "Headquarters: Remote, US Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seeing the impact of what they build. If you are energized by turning messy customer revenue problems into products teams can rely on every day, this could be a great fit. About the Role We are looking for a Sr. Product Manager to join our Product Management team. In this role, you will own a product"
-  },
-  {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "product",
-    "title": "Fiserv: CashFlow Central Program Manager",
-    "url": "https://weworkremotely.com/remote-jobs/fiserv-cashflow-central-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "text": "Headquarters: Remote, South Carolina Calling all innovators – find your future at Fiserv. We’re Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations, merchants, and consumers to one another millions of times a day – quickly, reliably, and securely. Any time you swipe your credit card, pay through a mobile app, or withdraw money from the bank, we’re involved. If you want to make an impact on a global scale, come make a difference at Fiserv. Job Title CashFlow Central Program Manager Fise"
   },
   {
     "source": "weworkremotely",
@@ -1896,12 +1920,60 @@
     "text": "Headquarters: United States of America, Eagan, Minnesota Job Description What if you could be the technical architect behind the partnerships that bring AI and workflow technology into legal practice, and you were accountable for whether those solutions actually work for customers? As Director, Partner Solutions Architect (PSA) for Legal on our Partnerships & Alliances team, you will lead the technical design of solutions that combine Thomson Reuters legal content and technology with our strategic partners' platforms. You will set architecture standards for partner offerings and make sure they"
   },
   {
-    "source": "weworkremotely",
-    "lane": "role",
-    "group": "product",
-    "title": "Thomson Reuters: Practice Innovation Advisor, Government",
-    "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-practice-innovation-advisor-government?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "text": "Headquarters: United States of America, New York, New York Job Description Thomson Reuters is building a dedicated Federal Practice Innovation team to serve our strategic federal government accounts. The Practice Innovation Advisor, Government is a senior, client-facing role that serves as an advisor to federal government accounts, helping agency legal and mission leaders think through how AI changes the way their organizations operate, serve the public, and deliver on their mandates. The role works across the full customer lifecycle, from pre-sale through post-sale, in close partnership with "
+    "source": "rss:OpportunityDesk",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "Nike Inc N7 Fund 2027 for Indigenous Youth (up to $25,000)",
+    "url": "https://opportunitydesk.org/2026/12/30/nike-inc-n7-fund-2027/",
+    "text": "Deadline: January 30, 2027 Applications are open for the Nike Inc N7 Fund 2027. Through the N7 Fund, NIKE, Inc. invests in nonprofits that serve Indigenous communities in North America. NIKE, Inc. supports nonprofit organizations that elevate Indigenous communities in North America by taking action to create a culture of belonging in sport that welcomes [...]"
+  },
+  {
+    "source": "rss:OpportunityDesk",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "EUI School of Transnational Governance Policy Leader Fellowship 2027 (Fully-funded)",
+    "url": "https://opportunitydesk.org/2026/12/30/eui-school-of-transnational-governance-policy-leader-fellowship-2027/",
+    "text": "Deadline: February 22, 2027 Applications are open for the EUI School of Transnational Governance Policy Leader Fellowship 2027. The Policy Leader Fellowship (PLF) is a residential programme bringing together policy practitioners with substantial experience to the EUI’s School of Transnational Governance (STG) to develop practical responses to transnational policy challenges. By drawing on their professional [...]"
+  },
+  {
+    "source": "rss:OpportunityDesk",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "iDICE Startup Bridge Founders Lab 2027",
+    "url": "https://opportunitydesk.org/2026/12/30/idice-startup-bridge-founders-lab-2027/",
+    "text": "Deadline: February 7, 2027 Applications are invited for the iDICE Startup Bridge Founders Lab 2027. iDICE Startup Bridge – Founders Lab is a 12-week capacity-building programme under the iDICE Startup Bridge initiative, designed to help early-stage founders take the first structured steps in building a digital or technical business. Founders Lab is built for people [...]"
+  },
+  {
+    "source": "rss:OpportunityDesk",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "Hyundai Motor Group Scholarship 2027-2028 at SOAS University of London",
+    "url": "https://opportunitydesk.org/2026/12/30/hyundai-motor-group-scholarship-2027-2028/",
+    "text": "Deadline: March 5, 2027 Applications are open for the Hyundai Motor Group Scholarship 2027-2028 at SOAS University of London. Hyundai Motor Group is offering multiple scholarships intended to nurture talent from Africa at SOAS University of London. These scholarships aim to cultivate experts for sustainable development in Africa and will continue to establish long-term collaboration [...]"
+  },
+  {
+    "source": "rss:OpportunityDesk",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "What Scholarship Applications Don’t Always Capture: The Value of Community Leadership Through Sports",
+    "url": "https://opportunitydesk.org/2026/12/29/what-scholarship-applications-dont-always-capture-the-value-of-community-leadership-through-sports/",
+    "text": "Scholarship applications often focus on academic achievements, extracurricular activities, athletic performance, and personal accomplishments. Students spend years improving their grades, participating in competitions, and building impressive résumés to increase their chances of receiving financial support for higher education. However, some of the most meaningful experiences cannot be fully captured through a list of achievements. Leadership, [...]"
+  },
+  {
+    "source": "rss:OpportunityDesk",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "Organisation for Economic Co-operation and Development (OECD) Internships 2027",
+    "url": "https://opportunitydesk.org/2026/12/29/oecd-internships-2027/",
+    "text": "Deadline: Rolling Basis Applications are open for the Organisation for Economic Co-operation and Development (OECD) Internships 2027. The OECD internships aim to bring curious and motivated students from diverse backgrounds into the Organisation to support the work of the OECD. It is an opportunity for successful candidates to work alongside policy experts and other specialists and [...]"
+  },
+  {
+    "source": "rss:OpportunityDesk",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "Eisenhower Global Scholars Program 2027-2028",
+    "url": "https://opportunitydesk.org/2026/12/29/eisenhower-global-scholars-program-2027-2028/",
+    "text": "Deadline: March 31, 2027 Applications are open for the Eisenhower Global Scholars Program 2027-2028. The Eisenhower Global Scholars Program sends four American university graduates abroad annually for an academic year of postgraduate studies at two prestigious European universities, the University of Oxford and IE University in Madrid, Spain, leading to a master’s degree and immersion [...]"
   },
   {
     "source": "rss:OpportunityDesk",
@@ -1928,140 +2000,100 @@
     "text": "Deadline: February 12, 2027 Applications are invited for the Eisenhower Fellowships Innovative Entrepreneurs Program 2027. The Eisenhower Fellowships will select ascendant, innovative international entrepreneurs, ages 32–45, who have demonstrated success in leading for-profit enterprises that generate positive social impact. These Fellows will spend nearly six weeks in the United States in October and November 2027. [...]"
   },
   {
-    "source": "rss:OpportunityDesk",
+    "source": "rss:Opps4Youth",
     "lane": "opp",
     "group": "fellowships",
-    "title": "Eisenhower Fellowships USA Program 2027",
-    "url": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-usa-program-2027/",
-    "text": "Deadline: March 1, 2027 Applications are open for the Eisenhower Fellowships USA Program 2027. In fall 2027, Eisenhower Fellowships will assemble a diverse group of visionaries from across the country and invite them for a unique four- or five-week program with both in-person and virtual components. The USA Program sends 10 – 12 outstanding mid-career [...]"
-  },
-  {
-    "source": "rss:OpportunityDesk",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "Renaissance Africa Energy Internship 2027",
-    "url": "https://opportunitydesk.org/2026/12/29/renaissance-africa-energy-internship-2027/",
-    "text": "Deadline: January 17, 2027 Applications are open for the Renaissance Africa Energy Internship 2027. The Renaissance Internship programme reflects Renaissance’s commitment to corporate social responsibility and support for the Student Industrial Work Experience Scheme (SIWES). This programme offers Nigerian students hands-on internship experience across multiple disciplines, fostering technical and professional growth. Renaissance Africa Energy Company [...]"
-  },
-  {
-    "source": "rss:OpportunityDesk",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training 2027",
-    "url": "https://opportunitydesk.org/2026/12/28/west-africa-regional-public-health-emergency-management-intermediate-training-2027/",
-    "text": "Deadline: January 31, 2027 Applications are open for the West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training 2027. The program is designed for mid-career public health professionals from West Africa with experience managing Public Health Emergency Operations Centers (PHEOCs) or leading emergency preparedness and response programs in their countries. Ahead of the two-week [...]"
-  },
-  {
-    "source": "rss:OpportunityDesk",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "National Media Awards Foundation BIPOC Mentorship Program 2027",
-    "url": "https://opportunitydesk.org/2026/12/28/bipoc-mentorship-program-2027/",
-    "text": "Deadline: January 4, 2027 Applications are open for the National Media Awards Foundation BIPOC Mentorship Program 2027. The National Media Awards Foundation’s mentorship program connects emerging and mid-career Black, Indigenous and other racialized publishing professionals in Canada with experienced industry mentors. Mentees will learn directly from a senior publishing leader through collaborative one-on-one meetings on [...]"
-  },
-  {
-    "source": "rss:OpportunityDesk",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)",
-    "url": "https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027/",
-    "text": "Deadline: January 10, 2027 Applications are open for the K-12 Formative Education Grant Competition 2027. The Transformative Education Lab (TLab) at Boston College invites K–12 educators and school professionals worldwide to apply for the inaugural Formative Education Grant Competition. This grant honors the many ways educators help students grow not only in knowledge, but as [...]"
-  },
-  {
-    "source": "rss:OpportunityDesk",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027",
-    "url": "https://opportunitydesk.org/2026/12/28/pheprr-fellowship-program-2027/",
-    "text": "Deadline: January 31, 2027 Applications are open for the Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027. The PHEPRR Fellowship is a 6-month training program funded by the United States Centers for Disease Control and Prevention (US CDC) and supported by the Nigeria Centre for Disease Control and Prevention (NCDC) and the [...]"
-  },
-  {
-    "source": "rss:OpportunityDesk",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "Michael Elliott Award for Excellence in African Storytelling 2027 ($5,000 cash prize)",
-    "url": "https://opportunitydesk.org/2026/12/28/michael-elliott-award-for-excellence-in-african-storytelling-2027/",
-    "text": "Deadline: January 8, 2027 The International Center for Journalists (ICFJ), the ONE Campaign, and the Elliott family are pleased to announce a call for entries for the Michael Elliott Award for Excellence in African Storytelling 2027. The program is entering its eleventh year and is widely considered to be one of the most prestigious journalism [...]"
+    "title": "Philanthropy Solutions Group (PSG): Join an Exclusive Global Philanthropy Network for Nonprofit Leaders, Fundraising Professionals, Consultants and Grantmaking ",
+    "url": "https://opportunitiesforyouth.org/2026/12/30/philanthropy-solutions-group-psg-join-an-exclusive-global-philanthropy-network-for-nonprofit-leaders-fundraising-professionals-consultants-and-grantmaking-experts/",
+    "text": "The Philanthropy Solutions Group (PSG) is a professional philanthropy network and global consulting practice dedicated to strengthening nonprofit organizations by connecting the professionals, leaders, advisors, fundraisers and institutions responsible for advancing the philanthropic and nonprofit sectors. Founded in 2024, Philanthropy Solutions Group provides a professional community for individuals and organizations involved in nonprofit leadership, fundraising, […] The post Philanthropy Solutions Group (PSG): Join an Exclusive Global Philanthropy Network for Nonprofit Leaders, Fundraising Professionals, Consultants and Grantmaking Experts appeared first on Opportunities for Youth."
   },
   {
     "source": "rss:Opps4Youth",
     "lane": "opp",
     "group": "fellowships",
-    "title": "PRISM AI Safety Research Fellowship 2027: Fully Remote International Research Opportunity for Aspiring AI Researchers",
-    "url": "https://opportunitiesforyouth.org/2026/12/29/prism-ai-safety-research-fellowship-2027-fully-remote-international-research-opportunity-for-aspiring-ai-researchers/",
-    "text": "The Peer-Driven Research Initiative for Safety Methodologies (PRISM) is an innovative research fellowship designed to develop the next generation of artificial intelligence (AI) safety researchers. Through its structured 16-week programme, PRISM connects aspiring researchers with experienced mentors and places them in small research teams to investigate important questions concerning the safety, reliability, governance and responsible […] The post PRISM AI Safety Research Fellowship 2027: Fully Remote International Research Opportunity for Aspiring AI Researchers appeared first on Opportunities for Youth."
+    "title": "MIT Climate and Energy Prize 2026–2027: Applications Now Open for Student-Led Climate Tech Startups and Innovative Energy Solutions",
+    "url": "https://opportunitiesforyouth.org/2026/12/30/mit-climate-and-energy-prize-2026-2027-applications-now-open-for-student-led-climate-tech-startups-and-innovative-energy-solutions/",
+    "text": "Overview of the MIT Climate and Energy Prize 2026–2027 The MIT Climate and Energy Prize (MIT CEP) 2026–2027 is an entrepreneurship competition designed to support innovative, student-led startups developing solutions to some of the world’s most pressing climate and energy challenges. Organised by the Massachusetts Institute of Technology (MIT), the competition provides an opportunity for […] The post MIT Climate and Energy Prize 2026–2027: Applications Now Open for Student-Led Climate Tech Startups and Innovative Energy Solutions appeared first on Opportunities for Youth."
   },
   {
     "source": "rss:Opps4Youth",
     "lane": "opp",
     "group": "fellowships",
-    "title": "Eisenhower Fellowships 2027–2028: Apply for International Leadership, Entrepreneurship and Global Scholars Programmes in the USA and Europe",
-    "url": "https://opportunitiesforyouth.org/2026/12/29/eisenhower-fellowships-2027-2028-apply-for-international-leadership-entrepreneurship-and-global-scholars-programmes-in-the-usa-and-europe/",
-    "text": "Applications are now open for three prestigious programmes offered by Eisenhower Fellowships (EF) for 2027 and 2028. The programmes provide opportunities for emerging and established leaders, innovative entrepreneurs and outstanding university graduates to develop their professional capabilities, strengthen international relationships and contribute to positive change in their communities and across the world. The three opportunities […] The post Eisenhower Fellowships 2027–2028: Apply for International Leadership, Entrepreneurship and Global Scholars Programmes in the USA and Europe appeared first on Opportunities for Youth."
+    "title": "UN Women Is Recruiting a Junior Professional Officer (JPO) Programme Analyst in Peace and Security & Humanitarian Action in Cairo, Egypt – Exclusive Opportunity",
+    "url": "https://opportunitiesforyouth.org/2026/12/30/un-women-is-recruiting-a-junior-professional-officer-jpo-programme-analyst-in-peace-and-security-humanitarian-action-in-cairo-egypt-exclusive-opportunity-for-dutch-nationals-2027/",
+    "text": "Are you passionate about gender equality, women’s rights, international development, humanitarian action, peacebuilding, and the protection of women and girls in conflict-affected regions? Are you looking to build an international career with the United Nations while contributing to programmes that promote women’s meaningful participation in peace processes and humanitarian responses? The United Nations Entity for […] The post UN Women Is Recruiting a Junior Professional Officer (JPO) Programme Analyst in Peace and Security & Humanitarian Action in Cairo, Egypt – Exclusive Opportunity for Dutch Nationals | 2027 appeared first on Opportunities for Youth."
   },
   {
     "source": "rss:Opps4Youth",
     "lane": "opp",
     "group": "fellowships",
-    "title": "Istituto Svizzero Residencies 2027/2028: Apply for Creative and Academic Residency Opportunities in Rome, Milan and Palermo, Italy",
-    "url": "https://opportunitiesforyouth.org/2026/12/29/istituto-svizzero-residencies-2027-2028-apply-for-creative-and-academic-residency-opportunities-in-rome-milan-and-palermo-italy/",
-    "text": "Introduction Are you an early-career artist, researcher, scholar, or curator looking for an opportunity to develop your creative practice, advance your research, build international networks, and collaborate with professionals across the artistic and academic communities? The Istituto Svizzero has announced its open calls for residencies for the 2027/2028 programme, offering opportunities in three major Italian […] The post Istituto Svizzero Residencies 2027/2028: Apply for Creative and Academic Residency Opportunities in Rome, Milan and Palermo, Italy appeared first on Opportunities for Youth."
+    "title": "AI Governance Taskforce Spring 2027: Apply for a 12-Week Global Remote Programme in Frontier AI Governance and Policy Research",
+    "url": "https://opportunitiesforyouth.org/2026/12/30/ai-governance-taskforce-spring-2027-apply-for-a-12-week-global-remote-programme-in-frontier-ai-governance-and-policy-research/",
+    "text": "The AI Governance Taskforce (AIGT) Spring 2027 is now accepting applications from experienced professionals worldwide who are interested in transitioning into artificial intelligence (AI) governance, policy research and the development of strategies to reduce catastrophic risks associated with advanced and frontier AI systems. Organized by Arcadia Impact, the AI Governance Taskforce is a specialized governance […] The post AI Governance Taskforce Spring 2027: Apply for a 12-Week Global Remote Programme in Frontier AI Governance and Policy Research appeared first on Opportunities for Youth."
   },
   {
     "source": "rss:Opps4Youth",
     "lane": "opp",
     "group": "fellowships",
-    "title": "Policy Leader Fellowship 2027–2028 at the European University Institute (EUI) – 10-Month Residential Fellowship in Florence, Italy (Fully Funded, Open to All Na",
-    "url": "https://opportunitiesforyouth.org/2026/12/29/policy-leader-fellowship-2027-2028-at-the-european-university-institute-eui-10-month-residential-fellowship-in-florence-italy-fully-funded-open-to-all-nationalities/",
-    "text": "The Policy Leader Fellowship (PLF) 2027–2028 at the European University Institute (EUI) is an international residential fellowship offering experienced policy professionals an opportunity to develop practical solutions to major global and transnational policy challenges. Hosted by the EUI’s School of Transnational Governance (STG) in Florence, Italy, the programme brings together accomplished professionals from different countries […] The post Policy Leader Fellowship 2027–2028 at the European University Institute (EUI) – 10-Month Residential Fellowship in Florence, Italy (Fully Funded, Open to All Nationalities) appeared first on Opportunities for Youth."
+    "title": "2027 GLF Landscape Leadership Camp in Kenya: Apply Now for a Fully or Partially Funded Opportunity to Empower Africa’s Next Generation of Environmental Leaders",
+    "url": "https://opportunitiesforyouth.org/2026/12/30/2027-glf-landscape-leadership-camp-in-kenya-apply-now-for-a-fully-or-partially-funded-opportunity-to-empower-africas-next-generation-of-environmental-leaders/",
+    "text": "The Global Landscapes Forum (GLF) has opened applications for the 2027 Landscape Leadership Camp, an exciting international leadership development opportunity for young students, professionals, experts, environmental advocates and visionary changemakers across Africa. Scheduled to take place in Nairobi, Kenya, in April 2027, the camp aims to bring together emerging African leaders who are passionate about […] The post 2027 GLF Landscape Leadership Camp in Kenya: Apply Now for a Fully or Partially Funded Opportunity to Empower Africa’s Next Generation of Environmental Leaders appeared first on Opportunities for Youth."
   },
   {
     "source": "rss:Opps4Youth",
     "lane": "opp",
     "group": "fellowships",
-    "title": "UNESCO-UNEVOC TVET Leadership Programme 2027: Global Systems Change Training for Mid- and Senior-Level TVET Leaders",
-    "url": "https://opportunitiesforyouth.org/2026/12/28/unesco-unevoc-tvet-leadership-programme-2027-global-systems-change-training-for-mid-and-senior-level-tvet-leaders/",
-    "text": "The UNESCO-UNEVOC TVET Leadership Programme (TLP) is a flagship global initiative that equips mid- to senior-level TVET professionals with the leadership vision, knowledge and competencies to drive institutional and systems-level transformation. Applications close: 31 January 2027 Participation fee: Free Who can apply: Mid- to senior-level TVET professionals Programme format: Online learning and a five-day in-person […] The post UNESCO-UNEVOC TVET Leadership Programme 2027: Global Systems Change Training for Mid- and Senior-Level TVET Leaders appeared first on Opportunities for Youth."
+    "title": "Fully Funded Policy Fellowship 2027 in Germany: CHA and NHF Open Applications for Pre-Doctoral and Postdoctoral Researchers in Berlin",
+    "url": "https://opportunitiesforyouth.org/2026/12/30/fully-funded-policy-fellowship-2027-in-germany-cha-and-nhf-open-applications-for-pre-doctoral-and-postdoctoral-researchers-in-berlin/",
+    "text": "The Centre for Humanitarian Action (CHA), in collaboration with the Network Humanitarian Research (NHF), has officially announced a call for applications for its 2027 Policy Fellowship Programme in Berlin, Germany. Funded by the Gerda Henkel Foundation, this prestigious two-month visiting fellowship offers an exciting opportunity for emerging researchers, PhD candidates, and postdoctoral scholars interested in […] The post Fully Funded Policy Fellowship 2027 in Germany: CHA and NHF Open Applications for Pre-Doctoral and Postdoctoral Researchers in Berlin appeared first on Opportunities for Youth."
   },
   {
     "source": "rss:Opps4Youth",
     "lane": "opp",
     "group": "fellowships",
-    "title": "The Earth Prize: A Global Environmental Sustainability Competition for Students($100,000+ in prizes)",
-    "url": "https://opportunitiesforyouth.org/2026/12/28/the-earth-prize-a-global-environmental-sustainability-competition-for-students/",
-    "text": "Key details: The Earth Prize 2027 What it is: An annual global environmental sustainability competition for students. Who can enter: Secondary-level students ages 13–19, worldwide. Team size: Enter individually or in a team of up to five students. Teammates may attend different schools. Registration deadline: January 10, 2027. Project submission deadline: January 31, 2027, at […] The post The Earth Prize: A Global Environmental Sustainability Competition for Students($100,000+ in prizes) appeared first on Opportunities for Youth."
+    "title": "2027 Health Justice Fellowship in California, USA: Fully Stipend-Supported Opportunity for College Students Interested in Public Health, Healthcare Policy and C",
+    "url": "https://opportunitiesforyouth.org/2026/12/30/2027-health-justice-fellowship-in-california-usa-fully-stipend-supported-opportunity-for-college-students-interested-in-public-health-healthcare-policy-and-community-leadership/",
+    "text": "The 2027 Health Justice Fellowship (HJF), organised by the Latino Coalition for a Healthy California (LCHC), presents an opportunity for eligible college and pre-med students to develop leadership skills, gain practical knowledge of public health and healthcare policy, and contribute to meaningful social change within their communities. This year-long fellowship is designed to prepare young […] The post 2027 Health Justice Fellowship in California, USA: Fully Stipend-Supported Opportunity for College Students Interested in Public Health, Healthcare Policy and Community Leadership appeared first on Opportunities for Youth."
   },
   {
     "source": "rss:Opps4Youth",
     "lane": "opp",
     "group": "fellowships",
-    "title": "OECD Paid Internship Programme 2027-28: How to Apply, Eligibility, Benefits & Work Areas",
-    "url": "https://opportunitiesforyouth.org/2026/12/28/oecd-internship-programme-2021/",
-    "text": "OECD internships aim to enable curious, motivated students from diverse backgrounds to join the Organisation and support its work. Successful candidates will have the opportunity to work alongside public policy experts and other specialists, and to apply their analytical and technical skills in an international environment. The internship program is open continuously. Students enrolled in a […] The post OECD Paid Internship Programme 2027-28: How to Apply, Eligibility, Benefits & Work Areas appeared first on Opportunities for Youth."
+    "title": "IDEP / ECA Integrated Development Planning Training Programme 2027: Funded Online Course for African Development Professionals",
+    "url": "https://opportunitiesforyouth.org/2026/12/29/idep-eca-integrated-development-planning-training-programme-2027-funded-online-course-for-african-development-professionals/",
+    "text": "The African Institute for Economic Development and Planning (IDEP), a subsidiary body of the United Nations Economic Commission for Africa (ECA), is inviting applications for its 2027 Integrated Development Planning online course. The programme is designed to strengthen the professional capacity of African policymakers, public officials and development practitioners involved in national and subnational development […] The post IDEP / ECA Integrated Development Planning Training Programme 2027: Funded Online Course for African Development Professionals appeared first on Opportunities for Youth."
   },
   {
     "source": "rss:Opps4Youth",
     "lane": "opp",
     "group": "fellowships",
-    "title": "OECD Internship Programme 2027-28 in France: Paid Internship Opportunities in Anti-Corruption, Public Integrity and Open Government",
-    "url": "https://opportunitiesforyouth.org/2026/12/28/oecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government/",
-    "text": "Are you a university student looking to gain international professional experience, strengthen your research and analytical skills, and contribute to policies that promote transparency, accountability and good governance around the world? The Organisation for Economic Co-operation and Development (OECD) is offering an exciting internship opportunity within its Public Governance Directorate (GOV), specifically the Anti-Corruption, Integrity […] The post OECD Internship Programme 2027-28 in France: Paid Internship Opportunities in Anti-Corruption, Public Integrity and Open Government appeared first on Opportunities for Youth."
+    "title": "Nike’s $625,000 Annual Grant Initiative Supporting Indigenous Youth Sports in North America: N7 Fund 2026–2027",
+    "url": "https://opportunitiesforyouth.org/2026/12/29/nikes-625000-annual-grant-initiative-supporting-indigenous-youth-sports-in-north-america-n7-fund-2026-2027/",
+    "text": "Application Deadline: January 30, 2027 Nonprofit organizations working to improve access to sports, promote inclusion, and empower Indigenous children and young people across North America are invited to apply for the Nike N7 Fund 2026–2027. Through this funding initiative, NIKE, Inc. continues its commitment to creating meaningful opportunities for Indigenous youth to participate in sports, […] The post Nike’s $625,000 Annual Grant Initiative Supporting Indigenous Youth Sports in North America: N7 Fund 2026–2027 appeared first on Opportunities for Youth."
   },
   {
     "source": "rss:Opps4Youth",
     "lane": "opp",
     "group": "fellowships",
-    "title": "Commonwealth Young Leaders Fellowship 2027: Eligibility, Benefits and How to Apply",
-    "url": "https://opportunitiesforyouth.org/2026/12/27/commonwealth-young-leaders-fellowship-2027-eligibility-benefits-and-how-to-apply/",
-    "text": "The Commonwealth Young Leaders Fellowship provides knowledge, networks and practical experience for exceptional young leaders from across the Commonwealth. London immersion week: From 8 March 2027 Who can apply: Young people under 35 from a Commonwealth member state Application deadline: 5 January 2027, 23:59 GMT About the Fellowship The Fellowship is the flagship leadership programme […] The post Commonwealth Young Leaders Fellowship 2027: Eligibility, Benefits and How to Apply appeared first on Opportunities for Youth."
+    "title": "Hoffmann Leaders for Planetary Futures: Global Leadership Programme for Climate and Nature Leaders",
+    "url": "https://opportunitiesforyouth.org/2026/12/29/hoffmann-leaders-for-planetary-futures-global-leadership-programme-for-climate-and-nature-leaders/",
+    "text": "The Hoffmann Leaders for Planetary Futures programme is inviting applications for its inaugural cohort, bringing together experienced leaders from different sectors to strengthen their ability to translate scientific evidence into decisions and practical solutions addressing climate change, biodiversity loss, and wider planetary challenges. The initiative is designed for established professionals with approximately 10–15 years of […] The post Hoffmann Leaders for Planetary Futures: Global Leadership Programme for Climate and Nature Leaders appeared first on Opportunities for Youth."
   },
   {
-    "source": "rss:Opps4Youth",
+    "source": "rss:Oyaop",
     "lane": "opp",
     "group": "fellowships",
-    "title": "The British Council GREAT Scholarships 2027-28: Fully Funded Study in the UK",
-    "url": "https://opportunitiesforyouth.org/2026/12/27/the-british-council-great-scholarships-2025-26-fully-funded-study-in-the-uk/",
-    "text": "The British Council GREAT Scholarships 2027-28 offer outstanding international students the opportunity to pursue postgraduate studies at top universities in the United Kingdom. These scholarships, available across multiple disciplines, provide up to £10,000 towards tuition fees, fostering academic excellence and global networking. This prestigious program is designed to promote cultural exchange and international collaboration, making it […] The post The British Council GREAT Scholarships 2027-28: Fully Funded Study in the UK appeared first on Opportunities for Youth."
+    "title": "Longworth Media Fellowships by Pulitzer Center",
+    "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/longworth-media-fellowships-by-pulitzer-center/",
+    "text": "Longworth Media Fellowships by Pulitzer Center The Longworth Media Fellowships support journalists in pursuing in-depth reporting projects. The opportunity is designed for journalists interested in producing impactful, public-interest journalism. Important eligibility note: This fellowship is not open to journalists worldwide. Applicants must be based in Chicago or elsewhere in the American Midwest. Journalists based outside […] The post Longworth Media Fellowships by Pulitzer Center appeared first on OYA Opportunities."
+  },
+  {
+    "source": "rss:Oyaop",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "FuSEP Summer Research Program 2027 in China | Fully Funded Summer Research Opportunity",
+    "url": "https://oyaop.com/opportunity/exchange-programs/fusep-summer-research-program-2027-in-china-fully-funded-summer-research-opportunity/",
+    "text": "FuSEP Summer Research Program 2027 in China | Fully Funded Summer Research Opportunity Applications are open for the Future Scientist Exchange Program (FuSEP) 2027, a six-week summer research programme hosted by the University of Science and Technology of China (USTC). The programme offers international undergraduate and graduate students an opportunity to work with USTC professors, […] The post FuSEP Summer Research Program 2027 in China | Fully Funded Summer Research Opportunity appeared first on OYA Opportunities."
   },
   {
     "source": "rss:Oyaop",
@@ -2126,22 +2158,6 @@
     "title": "Dubai Business Associates Programme 2027 in UAE (Fully Funded)",
     "url": "https://oyaop.com/opportunity/exchange-programs/dubai-business-associates-programme-2027-in-uae-fully-funded/",
     "text": "Dubai Business Associates Programme 2027 in UAE (Fully Funded) The Dubai Business Associates (DBA) Programme is a fully funded, nine-month professional development programme in Dubai, United Arab Emirates. It offers selected international participants practical consulting experience, professional training, leadership development and exposure to leading businesses and institutions. The programme is designed for ambitious graduates and […] The post Dubai Business Associates Programme 2027 in UAE (Fully Funded) appeared first on OYA Opportunities."
-  },
-  {
-    "source": "rss:Oyaop",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "Columbia University Human Rights Essay Contest 2027 – Win Up to USD 700",
-    "url": "https://oyaop.com/opportunity/competitions-and-awards/columbia-university-human-rights-essay-contest-2027-win-up-to-usd-700/",
-    "text": "Columbia University Human Rights Essay Contest 2027 – Win Up to USD 700 The 2027 Human Rights Essay Contest, organised by the Institute for the Study of Human Rights (ISHR) at Columbia University, invites students to submit outstanding academic essays addressing human rights issues, challenges, and solutions. Students from different academic disciplines can participate, provided […] The post Columbia University Human Rights Essay Contest 2027 – Win Up to USD 700 appeared first on OYA Opportunities."
-  },
-  {
-    "source": "rss:Oyaop",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "World Youth Leadership Conference (WYLC) 2027 in Bangkok, Thailand",
-    "url": "https://oyaop.com/opportunity/conferences/world-youth-leadership-conference-wylc-2027-in-bangkok-thailand/",
-    "text": "World Youth Leadership Conference (WYLC) 2027 in Bangkok, Thailand The World Youth Leadership Conference (WYLC) 2027 will take place in Bangkok, Thailand, on 27–28 March 2027, bringing together 200 young leaders from more than 50 countries. Organized by Global Entrepreneurship Bootcamp INC (GEB INC), WYLC offers an international platform for young people to develop leadership […] The post World Youth Leadership Conference (WYLC) 2027 in Bangkok, Thailand appeared first on OYA Opportunities."
   },
   {
     "source": "rss:Mladiinfo",
@@ -2243,6 +2259,46 @@
     "source": "rss:OppsForAfricans",
     "lane": "opp",
     "group": "fellowships",
+    "title": "Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend)",
+    "url": "https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london/",
+    "text": "Application Deadline: 5 March 2027 Applications are now open for the 2027/2028 Hyundai Motor Group Scholarships. Hyundai Motor Group is offering multiple scholarships intended to nurture talent from Africa at… The post Hyundai Motor Group Scholarships 2027/2028 for young Africans to study at SOAS University of London (Funded Study plus Annual stipend) appeared first on Opportunities For Africans."
+  },
+  {
+    "source": "rss:OppsForAfricans",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "Allan Gray Graduate Analyst Programme 2028 for final‑year South African students.",
+    "url": "https://www.opportunitiesforafricans.com/allan-gray-graduate-analyst-programme-2028-for-final-year-south-african-students/",
+    "text": "Application Deadline: 12 March 2027 Applications are now open for the 2028 Allan Gray Graduate Analyst Programme. GAP is a rotational programme that is designed to deepen your analytical strength,… The post Allan Gray Graduate Analyst Programme 2028 for final‑year South African students. appeared first on Opportunities For Africans."
+  },
+  {
+    "source": "rss:OppsForAfricans",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "The UNESCO-UNEVOC TVET Leadership Programme (TLP) 2027 for mid- to senior-level TVET leaders",
+    "url": "https://www.opportunitiesforafricans.com/the-unesco-unevoc-tvet-leadership-programme-tlp-2027-for-mid-to-senior-level-tvet-leaders/",
+    "text": "Application Deadline: 31 January 2027. Applications are now open for the 2027 UNESCO-UNEVOC TVET Leadership Programme. The UNESCO-UNEVOC TVET Leadership Programme (TLP) is a flagship global programme designed to strengthen… The post The UNESCO-UNEVOC TVET Leadership Programme (TLP) 2027 for mid- to senior-level TVET leaders appeared first on Opportunities For Africans."
+  },
+  {
+    "source": "rss:OppsForAfricans",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "The iDICE Founders Lab Cohort 3 for Young Nigerian Tech Innovators (₦10 Million in non-equity funding)",
+    "url": "https://www.opportunitiesforafricans.com/the-idice-founders-lab-cohort-3/",
+    "text": "Application Deadline: Ongoing Applications are now open for the iDICE Founders Lab Cohort 3. iDICE Startup Bridge – Founders Lab is a 12-week capacity-building programme under the iDICE Startup Bridge… The post The iDICE Founders Lab Cohort 3 for Young Nigerian Tech Innovators (₦10 Million in non-equity funding) appeared first on Opportunities For Africans."
+  },
+  {
+    "source": "rss:OppsForAfricans",
+    "lane": "opp",
+    "group": "fellowships",
+    "title": "The NASEM Mentorship Programme 2027 for early-career Women in Vaccinology.",
+    "url": "https://www.opportunitiesforafricans.com/the-nasem-mentorship-programme-2027-for-early-career-women-in-vaccinology/",
+    "text": "Application Deadline: December 31st, 2027 Applications are now open for the 2027 NASEM Mentorship Programme. With support from the Gates Foundation, the National Academies of Sciences, Engineering, and Medicine (NASEM)… The post The NASEM Mentorship Programme 2027 for early-career Women in Vaccinology. appeared first on Opportunities For Africans."
+  },
+  {
+    "source": "rss:OppsForAfricans",
+    "lane": "opp",
+    "group": "fellowships",
     "title": "The Renaissance Africa Energy Internship Programme 2027 for young Nigerian students.",
     "url": "https://www.opportunitiesforafricans.com/the-renaissance-africa-energy-internship-programme-2027/",
     "text": "Application Deadline: 17th January 2027 Applications are now open for the 2027 Renaissance Africa Energy Internship Programme. Renaissance Africa Energy Company Limited, (“Renaissance”) is a leading integrated energy company committed… The post The Renaissance Africa Energy Internship Programme 2027 for young Nigerian students. appeared first on Opportunities For Africans."
@@ -2280,363 +2336,323 @@
     "text": "Application Deadline: 31 January 2027 Applications are now open for the 2027 Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program. The PHEPRR Fellowship is a 6-month training program… The post The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded) appeared first on Opportunities For Africans."
   },
   {
-    "source": "rss:OppsForAfricans",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "The AIJN Investigative Story Grants and Mentorship Programme 2027 for independent Africa-based media organizations (USD 10,000 grant)",
-    "url": "https://www.opportunitiesforafricans.com/the-aijn-investigative-story-grants-and-mentorship-programme-2027/",
-    "text": "Application Deadline: 25 January 2027. Applications are now open for the 2027 AIJN Investigative Story Grants and Mentorship Programme. The African Investigative Journalism Network is offering grants of up to… The post The AIJN Investigative Story Grants and Mentorship Programme 2027 for independent Africa-based media organizations (USD 10,000 grant) appeared first on Opportunities For Africans."
-  },
-  {
-    "source": "rss:OppsForAfricans",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "The Paradigm Initiative PIN@20 Essay Competition for young Africans.",
-    "url": "https://www.opportunitiesforafricans.com/the-paradigm-initiative-pin20-essay-competition-for-young-africans/",
-    "text": "Application Deadline: January 8, 2027 Applications are now open for the Paradigm Initiative PIN@20 Essay Competition. Governments and social media platforms are thinking harder than ever about age limits. Some want… The post The Paradigm Initiative PIN@20 Essay Competition for young Africans. appeared first on Opportunities For Africans."
-  },
-  {
-    "source": "rss:OppsForAfricans",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "The Access Bank Entry-Level Graduate Trainee Program (ELTP Retail)  2027 for young Nigerian graduates.",
-    "url": "https://www.opportunitiesforafricans.com/the-access-bank-entry-level-graduate-trainee-program-eltp-retail-2027/",
-    "text": "Application Deadline: December 27, 2026 Applications are now open for the 2027 Access Bank Entry-Level Graduate Trainee Program. The Entry Level Training Program (ELTP) is your gateway to that journey.… The post The Access Bank Entry-Level Graduate Trainee Program (ELTP Retail) 2027 for young Nigerian graduates. appeared first on Opportunities For Africans."
-  },
-  {
-    "source": "rss:OppsForAfricans",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "The National Treasury Graduate Internship Programme 2027 for Young South African graduates (24 months)",
-    "url": "https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027/",
-    "text": "Application Deadline: 15 January 2027 Applications are now open for the 2027 National Treasury Internship Programme. The National Treasury 24-month Internship Programme offers graduates opportunities to enhance skills and… The post The National Treasury Graduate Internship Programme 2027 for Young South African graduates (24 months) appeared first on Opportunities For Africans."
-  },
-  {
-    "source": "rss:OppsForAfricans",
-    "lane": "opp",
-    "group": "fellowships",
-    "title": "The UAC Chemical and Allied Products PLC (CAP)  Management Trainee Programme 2027 for young Nigerian graduates.",
-    "url": "https://www.opportunitiesforafricans.com/the-uac-chemical-and-allied-products-plc-cap-management-trainee-programme-2027-for-young-nigerian-graduates/",
-    "text": "Application Deadline: January 5th, 2027 Applications are now open for the 2027 UAC Chemical and Allied Products PLC (CAP) Management Trainee Programme. Chemical and Allied Products PLC (CAP), a subsidiary… The post The UAC Chemical and Allied Products PLC (CAP) Management Trainee Programme 2027 for young Nigerian graduates. appeared first on Opportunities For Africans."
+    "source": "rss:Jobicy",
+    "lane": "role",
+    "group": "ai_ml",
+    "title": "Personal Injury Case Manager – Arizona",
+    "url": "https://jobicy.com/jobs/173364-personal-injury-case-manager-arizona",
+    "text": "About Finch We’re building the applied AI platform for consumer law. Legal is the largest services market in the global economy, and consumer law drives tangible, customer outcomes. Our purpose-built..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior Platform Engineer (100% Remote within Türkiye)",
-    "url": "https://jobicy.com/jobs/169234-senior-platform-engineer-100-remote-within-turkiye",
-    "text": "Welcome to the good side of tech 👋 You might have heard about us, but with a different name: DoktorTakvimi. It all started 12 years ago when we asked ourselves:..."
+    "title": "Sr. Performance Engineer",
+    "url": "https://jobicy.com/jobs/173363-sr-performance-engineer",
+    "text": "Aypa Power is a leading developer, owner, and operator of utility-scale energy storage and hybrid renewable projects that power our communities and cities. Our mission is to responsibly decarbonize the..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior Sales Engineer – UK",
-    "url": "https://jobicy.com/jobs/173003-senior-sales-engineer-uk-4",
-    "text": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of..."
+    "title": "Senior Insurance Product Manager, Property",
+    "url": "https://jobicy.com/jobs/173362-senior-insurance-product-manager-property-4",
+    "text": "We are looking for a Senior Insurance Product Manager to join our team in creating the most loved insurance on the planet. This is a critical role within the Insurance..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior Sales Engineer – Enterprise UK&I",
-    "url": "https://jobicy.com/jobs/173002-senior-sales-engineer-enterprise-uk-i-2",
-    "text": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of..."
+    "title": "Patient Engagement Specialist",
+    "url": "https://jobicy.com/jobs/173353-patient-engagement-specialist",
+    "text": "Who We Are Evergreen Nephrology partners with nephrologists to transform kidney care through a value-based, person-centered, holistic, and comprehensive approach to kidney care. We believe patients living with kidney disease..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Mid-Market Account Executive – Mexico",
-    "url": "https://jobicy.com/jobs/173000-mid-market-account-executive-mexico",
-    "text": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of..."
+    "title": "Account Manager – Utah",
+    "url": "https://jobicy.com/jobs/173359-account-manager-utah",
+    "text": "About ParetoHealth ParetoHealth is redefining the way employers fund healthcare. As the largest and fastest-growing benefits captive in the United States, we help thousands of small and midsize employers take..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Data Engineer, AI & Analytics (Remote – Contractor)",
-    "url": "https://jobicy.com/jobs/172999-data-engineer-ai-analytics-remote-contractor-2",
-    "text": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy..."
+    "title": "Summer Internship – Billing Financial Systems",
+    "url": "https://jobicy.com/jobs/173358-summer-internship-billing-financial-systems",
+    "text": "About Our Company: Headquartered in Denver, Colorado, Cologix is a leading North America network-neutral interconnection and hyperscale edge data center company. Our platform gives customers access to 45+ digital edge..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Principal/Senior Clinical Data Scientist",
-    "url": "https://jobicy.com/jobs/172998-principal-senior-clinical-data-scientist-2",
-    "text": "Position Summary: The Principal/Senior Clinical Scientist is responsible for leading the clinical science function across assigned Oncology, Rare Diseases, and/or Autoimmune clinical development programs, from study start-up through database lock,..."
+    "title": "Senior Architect, Platform Security",
+    "url": "https://jobicy.com/jobs/173357-senior-architect-platform-security-2",
+    "text": "About AppOmni AppOmni is redefining SaaS security for the age of agentic security operations. As AI transforms the way security teams build, operate, and defend their environments, AppOmni is pioneering..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "AI Engineer (Remote – Contractor)",
-    "url": "https://jobicy.com/jobs/172997-ai-engineer-remote-contractor-2",
-    "text": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy..."
+    "title": "Personal Injury Case Manager – Oregon",
+    "url": "https://jobicy.com/jobs/173356-personal-injury-case-manager-oregon",
+    "text": "About Finch We’re building the applied AI platform for consumer law. Legal is the largest services market in the global economy, and consumer law drives tangible, customer outcomes. Our purpose-built..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Principal Biostatistician",
-    "url": "https://jobicy.com/jobs/172996-principal-biostatistician-2",
-    "text": "Position Summary: Job Description Provides statistical support for all phases of clinical development. Specific responsibilities include writing and reviewing statistical sections of protocols, writing and reviewing statistical analysis plans including..."
+    "title": "Senior Project Development Associate, East",
+    "url": "https://jobicy.com/jobs/173355-senior-project-development-associate-east",
+    "text": "Aypa Power is a leading developer, owner, and operator of utility-scale energy storage and hybrid renewable projects that power our communities and cities. Our mission is to responsibly decarbonize the..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Data Engineer, AI & Analytics (FTC)",
-    "url": "https://jobicy.com/jobs/172995-data-engineer-ai-analytics-ftc-2",
-    "text": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy..."
+    "title": "CLX Pet Advocate",
+    "url": "https://jobicy.com/jobs/173354-clx-pet-advocate-2",
+    "text": "What you’re applying for We’re looking for a seasoned pet claims professional to help families get fair, fast answers when their animals need care. Joining our Pet Claims team, you’ll..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Clinical Research Associate II/ Senior Clinical Research Associate",
-    "url": "https://jobicy.com/jobs/172994-clinical-research-associate-ii-senior-clinical-research-associate",
-    "text": "Precision for Medicine is not your typical CRO. At Precision for Medicine we have brought together new technologies, expertise and operational scale to help the life sciences improve the speed,..."
+    "title": "Account Manager – New England (MA, NH, VT, ME)",
+    "url": "https://jobicy.com/jobs/173351-account-manager-new-england-ma-nh-vt-me",
+    "text": "About ParetoHealth ParetoHealth is redefining the way employers fund healthcare. As the largest and fastest-growing benefits captive in the United States, we help thousands of small and midsize employers take..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Technical Account Manager",
-    "url": "https://jobicy.com/jobs/172993-technical-account-manager",
-    "text": "HackerOne is a global leader in Continuous Threat Exposure Management (CTEM) and the only solution provider that pairs the simultaneous trust of the Fortune 500 and the world’s largest community..."
+    "title": "Senior Backend Engineer",
+    "url": "https://jobicy.com/jobs/173348-senior-backend-engineer",
+    "text": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "AI Engineer (FTC)",
-    "url": "https://jobicy.com/jobs/172992-ai-engineer-ftc-2",
-    "text": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy..."
+    "title": "Enterprise Account Executive, Benelux",
+    "url": "https://jobicy.com/jobs/173347-enterprise-account-executive-benelux-5",
+    "text": "Help the world move AI. At Kong, we’re building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently...."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Accounting Superheroes – Associates, Managers, Senior Managers",
-    "url": "https://jobicy.com/jobs/169108-accounting-superheroes-associates-managers-senior-managers",
-    "text": "Come join our fun team 🎉 & learn from the best in the industry! 🥇 van den Boom & Associates is a finance and accounting services firm. We specialize in..."
+    "title": "Head of Compliance Advisory – Payments and Mobile, (12 month fixed term contract)",
+    "url": "https://jobicy.com/jobs/173346-head-of-compliance-advisory-payments-and-mobile-12-month-fixed-term-contract-2",
+    "text": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Implementation Support Specialist",
-    "url": "https://jobicy.com/jobs/168408-implementation-support-specialist",
-    "text": "Who We Are: SmithRx is a rapidly growing, venture-backed Health-Tech company. Our mission is to disrupt the expensive and inefficient Pharmacy Benefit Management (PBM) sector by building a next-generation drug..."
+    "title": "LLM Engineer — Post-Training (Remote – UK)",
+    "url": "https://jobicy.com/jobs/173345-llm-engineer-post-training-remote-uk-2",
+    "text": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Affirm Bank Treasury Manager",
-    "url": "https://jobicy.com/jobs/172991-affirm-bank-treasury-manager",
-    "text": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters..."
+    "title": "Senior Account Executive",
+    "url": "https://jobicy.com/jobs/173344-senior-account-executive",
+    "text": "Rithum™ is the world’s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers,..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Customer Success Manager",
-    "url": "https://jobicy.com/jobs/172989-customer-success-manager",
-    "text": "AssetWatch serves global manufacturers by powering manufacturing uptime through the delivery of an unparalleled condition monitoring experience, with a passion to care about the assets our customers care for every..."
+    "title": "Business Intelligence Data Architect",
+    "url": "https://jobicy.com/jobs/173343-business-intelligence-data-architect",
+    "text": "What is Contentstack? Contentstack is redefining how modern digital experiences are built and managed. As the pioneer of the Agentic Experience Platform (AXP), Contentstack brings together structured content and brand..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Affirm Bank Strategic Finance Lead",
-    "url": "https://jobicy.com/jobs/172988-affirm-bank-strategic-finance-lead",
-    "text": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters..."
+    "title": "Performance Marketer (Remote – Spain)",
+    "url": "https://jobicy.com/jobs/173342-performance-marketer-remote-spain-2",
+    "text": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Business Development Representative",
-    "url": "https://jobicy.com/jobs/172986-business-development-representative-2",
-    "text": "AssetWatch serves global manufacturers by powering manufacturing uptime through the delivery of an unparalleled condition monitoring experience, with a passion to care about the assets our customers care for every..."
+    "title": "Public Sector Partnerships Lead – France",
+    "url": "https://jobicy.com/jobs/173341-public-sector-partnerships-lead-france-2",
+    "text": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Social Media Contractor, Participant Community",
-    "url": "https://jobicy.com/jobs/172985-social-media-contractor-participant-community",
-    "text": "At Dscout, we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare..."
+    "title": "Regulatory and Start Up Specialist (Portuguese speaker)",
+    "url": "https://jobicy.com/jobs/173339-regulatory-and-start-up-specialist-portuguese-speaker",
+    "text": "Precision for Medicine is a global Clinical Research Organization with uniquely integrated offering which enables the science of precision medicine by combining novel clinical trial designs, industry-leading operational and medical..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Affirm Bank Enterprise Risk Management Manager",
-    "url": "https://jobicy.com/jobs/172984-affirm-bank-enterprise-risk-management-manager",
-    "text": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters..."
+    "title": "Enterprise Solutions Engineer – Sweden",
+    "url": "https://jobicy.com/jobs/173338-enterprise-solutions-engineer-sweden-2",
+    "text": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior Paid Search Manager",
-    "url": "https://jobicy.com/jobs/172982-senior-paid-search-manager",
-    "text": "WHO ARE WE? Launch Potato is the discovery and conversion company. We reach tens of millions of people every month through our brands, including FinanceBuzz, All About Cookies, and OnlyInYourState...."
+    "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
+    "url": "https://jobicy.com/jobs/173337-dedicated-linux-desktop-devices-support-engineer-singapore-3",
+    "text": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "B2B Growth Marketing Manager – Industrial/SaaS",
-    "url": "https://jobicy.com/jobs/172981-b2b-growth-marketing-manager-industrial-saas",
-    "text": "AssetWatch serves global manufacturers by powering manufacturing uptime through the delivery of an unparalleled condition monitoring experience, with a passion to care about the assets our customers care for every..."
+    "title": "Special Investigations Specialist",
+    "url": "https://jobicy.com/jobs/173334-special-investigations-specialist",
+    "text": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Sr. Associate Business Development Director I",
-    "url": "https://jobicy.com/jobs/172979-sr-associate-business-development-director-i-2",
-    "text": "ICON Prime is seeking an entrepreneurial, high-impact Associate Business Development Director to expand our defense business across the military services, from military construction (MILCON) to defense technology (MilTech). You will..."
+    "title": "Licensed Independent Clinical Social Worker",
+    "url": "https://jobicy.com/jobs/173335-licensed-independent-clinical-social-worker",
+    "text": "Private practice with no doors and no overhead. BetterHelp is one of the world’s largest online therapy platforms for mental health professionals who want to focus on client care —..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior Collections Specialist",
-    "url": "https://jobicy.com/jobs/172978-senior-collections-specialist",
-    "text": "At Dscout, we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare..."
+    "title": "Performance Strategist (Technical Account Manager)",
+    "url": "https://jobicy.com/jobs/173333-performance-strategist-technical-account-manager",
+    "text": "Liftoff is a leading AI-powered performance marketing platform for the mobile app economy. Our end-to-end technology stack helps app marketers acquire and retain high-value users, while enabling publishers to maximize..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Affirm Bank Accounting Lead",
-    "url": "https://jobicy.com/jobs/172977-affirm-bank-accounting-lead",
-    "text": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters..."
+    "title": "Security Engineer, Infrastructure Security",
+    "url": "https://jobicy.com/jobs/173332-security-engineer-infrastructure-security-3",
+    "text": "About the Team Security is at the foundation of OpenAI’s mission to ensure that artificial general intelligence benefits all of humanity. The Security team protects OpenAI’s technology, people, and products...."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Dispatch Specialist",
-    "url": "https://jobicy.com/jobs/168648-dispatch-specialist",
-    "text": "Job Details: The Job/What You’ll Do: The Dispatch Specialist I is responsible for managing dispatch functions for crisis line services. The Dispatch Specialist is responsible for facilitating, tracking, and ensuring..."
+    "title": "Strategic Business Development Executive (Private Defense & Aerospace)",
+    "url": "https://jobicy.com/jobs/173323-strategic-business-development-executive-private-defense-aerospace",
+    "text": "Build the data infrastructure that powers physical AI. Physical AI is moving from research labs into production fleets across industries. As robots scale across the real world, from factories to..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Electrical Assessor II",
-    "url": "https://jobicy.com/jobs/168877-electrical-assessor-ii",
-    "text": "The Opportunity: Facility Optimization Solutions, LLC (FOS), is a subsidiary of CannonDesign. At FOS, it’s all about the people. We’re constantly growing, and that’s where this new opportunity comes in...."
+    "title": "Licensed Clinical Social Worker (LCSW)",
+    "url": "https://jobicy.com/jobs/173331-licensed-clinical-social-worker-lcsw",
+    "text": "Private practice with no doors and no overhead. BetterHelp is one of the world’s largest online therapy platforms for mental health professionals who want to focus on client care —..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Data Scientist, Enterprise Analytics",
-    "url": "https://jobicy.com/jobs/172975-data-scientist-enterprise-analytics",
-    "text": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50..."
+    "title": "Performance Strategist (Ad Operations Executive)",
+    "url": "https://jobicy.com/jobs/173329-performance-strategist-ad-operations-executive",
+    "text": "Liftoff is a leading AI-powered performance marketing platform for the mobile app economy. Our end-to-end technology stack helps app marketers acquire and retain high-value users, while enabling publishers to maximize..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Head of Business Development, LATAM",
-    "url": "https://jobicy.com/jobs/172974-head-of-business-development-latam-2",
-    "text": "About the Role The Head of Business Development, LATAM will lead OpenAI’s regional BD strategy and execution. You will serve as the single-threaded point of contact for regional leadership across..."
+    "title": "Security Engineer, Agent Security",
+    "url": "https://jobicy.com/jobs/173328-security-engineer-agent-security-2",
+    "text": "About the TeamThe team’s mission is to accelerate the secure evolution of agentic AI systems at OpenAI. To achieve this, the team designs, implements, and continuously refines security policies, frameworks,..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Enterprise Core Sales Engineer – France",
-    "url": "https://jobicy.com/jobs/172973-enterprise-core-sales-engineer-france-2",
-    "text": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of..."
+    "title": "Licensed Clinical Professional Counselor",
+    "url": "https://jobicy.com/jobs/173327-licensed-clinical-professional-counselor",
+    "text": "Private practice with no doors and no overhead. BetterHelp is one of the world’s largest online therapy platforms for mental health professionals who want to focus on client care —..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Candidate Experience Specialist, Contractor (AUS)",
-    "url": "https://jobicy.com/jobs/172972-candidate-experience-specialist-contractor-aus-2",
-    "text": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50..."
+    "title": "Corporate Counsel",
+    "url": "https://jobicy.com/jobs/173325-corporate-counsel",
+    "text": "Liftoff is a leading AI-powered performance marketing platform for the mobile app economy. Our end-to-end technology stack helps app marketers acquire and retain high-value users, while enabling publishers to maximize..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Enterprise Core Sales Engineer – DACH",
-    "url": "https://jobicy.com/jobs/172970-enterprise-core-sales-engineer-dach-2",
-    "text": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of..."
+    "title": "ChatGPT Performance Engineer",
+    "url": "https://jobicy.com/jobs/173324-chatgpt-performance-engineer-2",
+    "text": "About the Team We bring OpenAI‘s technology to the world through products like ChatGPT and the OpenAI API. We seek to learn from deployment and distribute the benefits of AI,..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Manager, Business Development – Poland",
-    "url": "https://jobicy.com/jobs/172969-manager-business-development-poland-2",
-    "text": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan acquires..."
+    "title": "LLM Engineer — Post-Training (Remote – Netherlands)",
+    "url": "https://jobicy.com/jobs/173319-llm-engineer-post-training-remote-netherlands-2",
+    "text": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Senior Data Engineer",
-    "url": "https://jobicy.com/jobs/172968-senior-data-engineer",
-    "text": "About WOO X WOO X is a global centralised crypto trading platform offering spot and perpetual futures trading. With roots in quantitative trading, we focus on the details that matter..."
+    "title": "LLM Engineer — Post-Training (Remote – Poland)",
+    "url": "https://jobicy.com/jobs/173318-llm-engineer-post-training-remote-poland-2",
+    "text": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Sr. Customer Success Manager",
-    "url": "https://jobicy.com/jobs/172967-sr-customer-success-manager",
-    "text": "About Firework Join Firework – Where Innovation Meets Impact Firework is revolutionizing connected commerce with the world’s most advanced and largest AI-powered video commerce platform, trusted by global brands and..."
+    "title": "LLM Engineer — Post-Training (Remote – Germany)",
+    "url": "https://jobicy.com/jobs/173317-llm-engineer-post-training-remote-germany-2",
+    "text": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Sales Development Representative (Permanent work from home)",
-    "url": "https://jobicy.com/jobs/172966-sales-development-representative-permanent-work-from-home-2",
-    "text": "Hi there! Thanks for stopping by 👋 Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We..."
+    "title": "LLM Engineer — Post-Training (Remote – France)",
+    "url": "https://jobicy.com/jobs/173316-llm-engineer-post-training-remote-france-2",
+    "text": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Support Engineer (APAC – Weekends)",
-    "url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
-    "text": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are..."
+    "title": "LLM Engineer — Post-Training (Remote – Italy)",
+    "url": "https://jobicy.com/jobs/173315-llm-engineer-post-training-remote-italy-2",
+    "text": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Enterprise Account Executive, CEE",
-    "url": "https://jobicy.com/jobs/172964-enterprise-account-executive-cee-2",
-    "text": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals..."
+    "title": "LLM Engineer — Post-Training (Remote – Portugal)",
+    "url": "https://jobicy.com/jobs/173314-llm-engineer-post-training-remote-portugal-2",
+    "text": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3..."
   },
   {
     "source": "rss:Jobicy",
     "lane": "role",
     "group": "ai_ml",
-    "title": "Manager, Network Contracting",
-    "url": "https://jobicy.com/jobs/171943-manager-network-contracting",
-    "text": "Oscar is hiring a Manager to join our Network Contracting Team. About the role: The Manager, Network Contracting & Services is responsible for managing a team of individuals who support..."
-  },
-  {
-    "source": "rss:Jobicy",
-    "lane": "role",
-    "group": "ai_ml",
-    "title": "QA/Test Engineer",
-    "url": "https://jobicy.com/jobs/172963-qa-test-engineer",
-    "text": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a..."
+    "title": "Senior Solutions Engineer | Sweden | Remote",
+    "url": "https://jobicy.com/jobs/173313-senior-solutions-engineer-sweden-remote-2",
+    "text": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale...."
   }
 ]
